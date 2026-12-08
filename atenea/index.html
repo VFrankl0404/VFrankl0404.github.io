@@ -2,15 +2,16 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<link rel="icon" href="img/favicon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ATENEA Perú</title>
-<meta name="claude:search" content="Sitio web institucional de una asociación científica peruana de neurociencias funcionales y neuromodulación. Presenta su misión, visión, líneas de trabajo, terapias explicadas para pacientes, organización, categorías de membresía y contacto. Estilo clásico en azul oscuro, dorado y mármol, con una columna jónica que se convierte en circuito neuronal.">
+<meta name="claude:search" content="Sitio web institucional de una asociación científica peruana de neurociencias funcionales y neuromodulación. Presenta su misión, visión, líneas de trabajo, terapias explicadas para pacientes, organización, publicaciones, categorías de membresía y contacto. Estilo clásico en azul oscuro, dorado y mármol, con el logotipo en medallón rodeado de un circuito neuronal.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&family=Source+Sans+3:wght@400;600&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
 <style>
 /* VOICE formal, elegante, científico: mucho aire, pocos tonos
-   IDEA un medallón de mármol tallado: la columna jónica del logo cuyo capitel se abre en circuito neuronal
-   PICTURE columna dorada sobre azul, volutas que se vuelven trazas con nodos que laten suavemente
+   IDEA el medallón de mármol del logo como sello institucional
+   PICTURE el logo en grande sobre azul, rodeado de trazas doradas con nodos que laten suavemente
    COLOUR mármol #f5f2ec, azul Atenea #10264a, dorado #c39a3e; noche en azul profundo
    TYPE Josefin Sans (geométrica como el logotipo) + Source Sans 3; cita en Cormorant
    LAYOUT portada azul a todo ancho: texto a la izquierda y columna a la derecha; en móvil título, columna, botones */
@@ -44,8 +45,9 @@ nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
 .btn.g{background:var(--gold);color:#10264a}
 .btn.o{color:#fff}
 .btn:hover,.btn:focus-visible{filter:brightness(1.1);outline:2px solid #fff;outline-offset:2px}
-.fig{position:relative;aspect-ratio:4/5;max-height:560px;width:100%}
+.fig{position:relative;aspect-ratio:1;max-height:540px;width:100%}
 .fig svg{position:absolute;inset:0;width:100%;height:100%}
+#logo{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:72%;aspect-ratio:1;border-radius:50%;box-shadow:0 18px 40px rgba(0,0,0,.4)}
 .pulse{animation:p 3.2s ease-in-out infinite}
 @keyframes p{50%{opacity:.35}}
 @media(prefers-reduced-motion:reduce){.pulse{animation:none}html{scroll-behavior:auto}}
@@ -79,6 +81,13 @@ td:first-child{font-weight:600;white-space:nowrap}
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px;counter-reset:s}
 .steps div{border-top:3px solid var(--gold);padding-top:14px}
 .steps b{font-family:"Josefin Sans";font-size:18px}
+.pubtabs{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 18px}
+.pubtabs span{padding:8px 16px;border:1px solid var(--line);border-radius:999px;font:600 15px "Josefin Sans";color:var(--soft)}
+.pubtabs .on{background:var(--navy);border-color:var(--navy);color:#fff}
+.empty{display:flex;gap:22px;align-items:center;padding:32px;border:1.5px dashed var(--line);border-radius:14px;background:var(--surf);color:var(--gold2)}
+.empty p{color:var(--soft);margin:0}
+.empty h3{color:var(--ink)}
+@media(max-width:600px){.empty{flex-direction:column;align-items:flex-start}}
 .contact{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,4vw,56px);align-items:start}
 form{display:grid;gap:14px}
 label{font-weight:600;font-size:15px;display:grid;gap:6px}
@@ -98,8 +107,8 @@ footer strong{color:#fff;font-family:"Josefin Sans"}
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="brand" href="#inicio"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#f5f2ec"/><path d="M8 20h10M10 20V9M16 20V9M8 8.5c0-2 2-2 2 0M18 8.5c0-2-2-2-2 0M9 8h8" stroke="#c39a3e" stroke-width="1.6" fill="none"/></svg>A<b>T</b>ENEA</a>
-  <div class="links"><a href="#nosotros">Nosotros</a><a href="#hacemos">Qué hacemos</a><a href="#neuromodulacion">Neuromodulación</a><a href="#organizacion">Organización</a><a href="#miembros">Hazte miembro</a><a href="#contacto">Contacto</a></div>
+  <a class="brand" href="#inicio"><img src="img/favicon.png" width="34" height="34" alt="" style="border-radius:50%">A<b>T</b>ENEA</a>
+  <div class="links"><a href="#nosotros">Nosotros</a><a href="#hacemos">Qué hacemos</a><a href="#neuromodulacion">Neuromodulación</a><a href="#organizacion">Organización</a><a href="#publicaciones">Publicaciones</a><a href="#miembros">Hazte miembro</a><a href="#contacto">Contacto</a></div>
 </div></nav>
 
 <header class="hero band" id="inicio"><div class="wrap">
@@ -110,7 +119,7 @@ footer strong{color:#fff;font-family:"Josefin Sans"}
     <p>Una comunidad abierta a toda disciplina que contribuya a comprender y modular el sistema nervioso.</p>
     <div class="cta"><a class="btn g" href="#miembros">Hazte miembro</a><a class="btn o" href="#nosotros">Conoce la asociación</a></div>
   </div>
-  <div class="fig" aria-label="Columna jónica dorada cuyo capitel se transforma en un circuito neuronal"><svg id="col"></svg></div>
+  <div class="fig"><svg id="col" aria-hidden="true"></svg><img id="logo" src="img/logo-atenea.webp" alt="Logotipo de ATENEA: perfil de la diosa Atenea con casco que integra un cerebro y circuitos, sobre un medallón de mármol"></div>
 </div></header>
 
 <section class="band" id="nosotros"><div class="wrap">
@@ -148,6 +157,13 @@ footer strong{color:#fff;font-family:"Josefin Sans"}
   </div>
 </div></section>
 
+<section class="band" id="publicaciones"><div class="wrap">
+  <h2>Publicaciones</h2>
+  <p class="lead">Aquí reuniremos el órgano oficial de difusión científica de ATENEA: trabajos originales, revisiones, casos clínicos, guías y acuerdos institucionales.</p>
+  <div class="pubtabs" role="tablist"><span class="on">Todas</span><span>Artículos</span><span>Casos clínicos</span><span>Guías y consensos</span><span>Boletines</span></div>
+  <div class="empty"><svg viewBox="0 0 64 64" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M14 8h26l10 10v38H14z M40 8v10h10 M22 30h20 M22 38h20 M22 46h12"/></svg><div><h3>Aún no hay publicaciones</h3><p>Las primeras publicaciones de la asociación aparecerán en esta sección. Si deseas proponer un trabajo, escríbenos desde el formulario de contacto.</p></div></div>
+</div></section>
+
 <section class="band" id="miembros" style="background:color-mix(in srgb,var(--gold) 8%,var(--bg))"><div class="wrap">
   <h2>Hazte miembro</h2>
   <p class="lead">Pueden unirse profesionales, científicos y técnicos de cualquier disciplina cuyo trabajo contribuya a los fines de la asociación.</p>
@@ -178,7 +194,6 @@ footer strong{color:#fff;font-family:"Josefin Sans"}
     <dl>
       <dt>Correo</dt><dd>contacto@atenea.org.pe</dd>
       <dt>Redes sociales</dt><dd>Facebook · LinkedIn · Instagram</dd>
-      <dt>Publicaciones</dt><dd>Nuestro órgano oficial de difusión científica publicará trabajos originales, revisiones y casos clínicos.</dd>
     </dl>
     <p class="note" style="color:var(--soft)">Correo y redes de ejemplo, pendientes de confirmar.</p>
   </div>
@@ -237,37 +252,22 @@ const s=document.getElementById('col');
 let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
 const draw=()=>{
  const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;seed=7;
- const cx=W/2,cw=Math.min(W*.2,90),top=H*.42,base=H*.95,fl=6;
- let g=`<defs><linearGradient id="gd" x1="0" x2="1"><stop offset="0" stop-color="#8f6b22"/><stop offset=".45" stop-color="#e8cc84"/><stop offset="1" stop-color="#a07a2c"/></linearGradient><radialGradient id="mb" cx=".5" cy=".45" r=".55"><stop offset="0" stop-color="#ffffff" stop-opacity=".16"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient></defs>`;
- g+=`<circle cx="${cx}" cy="${H*.4}" r="${Math.min(W,H)*.47}" fill="url(#mb)"/>`;
- // circuit traces from capital
+ const cx=W/2,cy=H/2,R=Math.min(W,H)*.36;
+ let g=`<defs><radialGradient id="mb" cx=".5" cy=".5" r=".5"><stop offset=".55" stop-color="#e8cc84" stop-opacity=".22"/><stop offset="1" stop-color="#e8cc84" stop-opacity="0"/></radialGradient></defs><circle cx="${cx}" cy="${cy}" r="${R*1.45}" fill="url(#mb)"/>`;
  const nodes=[];let tr='';
- for(let i=0;i<16;i++){
-  const side=i%2?1:-1,sx=cx+side*cw*(.4+rnd()*.5),sy=top-6;
-  let x=sx,y=sy,d=`M${x} ${y}`;
-  const steps=2+Math.floor(rnd()*3);
-  for(let k=0;k<steps;k++){
-   const up=H*(.05+rnd()*.08);y-=up;d+=`V${y}`;
-   const dx=side*W*(.04+rnd()*.1);x+=dx;y-=Math.abs(dx)*.6;d+=`L${x} ${y}`;
-  }
-  x=Math.max(14,Math.min(W-14,x));y=Math.max(14,y);
-  tr+=`<path d="${d}" />`;nodes.push([x,y,i]);
+ for(let i=0;i<22;i++){
+  const a=i/22*Math.PI*2+rnd()*.12;
+  let x=cx+Math.cos(a)*(R+4),y=cy+Math.sin(a)*(R+4),d=`M${x} ${y}`;
+  const l1=R*(.12+rnd()*.18);x+=Math.cos(a)*l1;y+=Math.sin(a)*l1;d+=`L${x} ${y}`;
+  const b=a+(rnd()<.5?-1:1)*.6,l2=R*(.08+rnd()*.14);x+=Math.cos(b)*l2;y+=Math.sin(b)*l2;d+=`L${x} ${y}`;
+  x=Math.max(10,Math.min(W-10,x));y=Math.max(10,Math.min(H-10,y));
+  tr+=`<path d="${d}"/>`;nodes.push([x,y,i]);
  }
+ g+=`<circle cx="${cx}" cy="${cy}" r="${R+4}" fill="none" stroke="#c39a3e" stroke-width="2"/>`;
  g+=`<g fill="none" stroke="#c39a3e" stroke-width="1.6" opacity=".85">${tr}</g>`;
- g+=nodes.map(n=>`<circle class="${n[2]%3?'':'pulse'}" style="animation-delay:${(n[2]%5)*.5}s" cx="${n[0]}" cy="${n[1]}" r="${n[2]%4?4:6}" fill="#10264a" stroke="#e8cc84" stroke-width="2"/>`).join('');
- // shaft
- g+=`<rect x="${cx-cw/2}" y="${top+H*.07}" width="${cw}" height="${base-top-H*.1}" fill="url(#gd)"/>`;
- for(let i=1;i<fl;i++){const x=cx-cw/2+cw*i/fl;g+=`<line x1="${x}" x2="${x}" y1="${top+H*.08}" y2="${base-H*.04}" stroke="#7a5a1c" stroke-opacity=".45" stroke-width="2"/>`;}
- // capital with volutes
- const vw=cw*1.9,vy=top+H*.035,vr=cw*.3;
- g+=`<rect x="${cx-vw/2}" y="${top}" width="${vw}" height="${H*.025}" rx="3" fill="url(#gd)"/>`;
- g+=`<path d="M${cx-vw/2+vr} ${vy}H${cx+vw/2-vr}" stroke="url(#gd)" stroke-width="${vr*.9}"/>`;
- [-1,1].forEach(sd=>{const x=cx+sd*(vw/2-vr);g+=`<circle cx="${x}" cy="${vy+vr*.2}" r="${vr}" fill="url(#gd)"/><path d="M${x} ${vy+vr*.2}m-${vr*.55} 0a${vr*.55} ${vr*.55} 0 1 1 ${vr*.55} ${vr*.55}a${vr*.32} ${vr*.32} 0 1 1 -${vr*.3} -${vr*.4}" fill="none" stroke="#6b4e17" stroke-width="2.2"/>`;});
- g+=`<rect x="${cx-cw*.62}" y="${top+H*.06}" width="${cw*1.24}" height="${H*.015}" fill="#e8cc84"/>`;
- // base
- g+=`<rect x="${cx-cw*.7}" y="${base-H*.04}" width="${cw*1.4}" height="${H*.02}" rx="3" fill="url(#gd)"/><rect x="${cx-cw*.85}" y="${base-H*.02}" width="${cw*1.7}" height="${H*.02}" fill="#a07a2c"/>`;
- g+=`<ellipse cx="${cx}" cy="${base+4}" rx="${cw*1.3}" ry="5" fill="#000" opacity=".3"/>`;
+ g+=nodes.map(n=>`<circle class="${n[2]%3?'':'pulse'}" style="animation-delay:${(n[2]%5)*.5}s" cx="${n[0]}" cy="${n[1]}" r="${n[2]%4?3.5:5.5}" fill="#10264a" stroke="#e8cc84" stroke-width="2"/>`).join('');
  s.innerHTML=g;
+ const L=document.getElementById('logo');L.style.width=L.style.height=(R*2)+'px';
 };
 const ro=new ResizeObserver(draw);ro.observe(s);
 }
