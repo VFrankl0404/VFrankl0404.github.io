@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATENEA Perú</title>
+<meta name="claude:search" content="Sitio web institucional de una asociación científica peruana de neurociencias funcionales y neuromodulación. Presenta su misión, visión, líneas de trabajo, terapias explicadas para pacientes, organización, categorías de membresía y contacto. Estilo clásico en azul oscuro, dorado y mármol, con una columna jónica que se convierte en circuito neuronal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&family=Source+Sans+3:wght@400;600&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE formal, elegante, científico: mucho aire, pocos tonos
+   IDEA un medallón de mármol tallado: la columna jónica del logo cuyo capitel se abre en circuito neuronal
+   PICTURE columna dorada sobre azul, volutas que se vuelven trazas con nodos que laten suavemente
+   COLOUR mármol #f5f2ec, azul Atenea #10264a, dorado #c39a3e; noche en azul profundo
+   TYPE Josefin Sans (geométrica como el logotipo) + Source Sans 3; cita en Cormorant
+   LAYOUT portada azul a todo ancho: texto a la izquierda y columna a la derecha; en móvil título, columna, botones */
+:root{color-scheme:light dark;--bg:light-dark(#f5f2ec,#0a1730);--surf:light-dark(#ffffff,#10224a);--ink:light-dark(#14213a,#eef0f5);--soft:light-dark(#4a5670,#b7c0d4);--navy:#10264a;--navy2:#0a1a36;--gold:#c39a3e;--gold2:light-dark(#9a7526,#d9b660);--line:light-dark(#ddd6c8,#26396a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Josefin Sans",system-ui,sans-serif;line-height:1.08;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:18px}
+h3{font-size:21px;margin-bottom:6px}
+p{margin:0 0 14px;max-width:68ch}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(48px,6vw,96px);padding-inline:max(5vw,16px)}
+nav{position:sticky;top:0;z-index:5;background:var(--navy2);color:#fff;padding:10px max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 22px "Josefin Sans";letter-spacing:.06em}
+.brand b{color:var(--gold)}
+.links{display:flex;gap:4px 18px;flex-wrap:wrap;margin-left:auto;font-size:15px}
+.links a{text-decoration:none;padding:8px 0;color:#d7dceb}
+.links a:hover,.links a:focus-visible{color:var(--gold)}
+.hero{background:radial-gradient(120% 90% at 80% 40%,#1a3a6e 0,var(--navy) 45%,var(--navy2) 100%);color:#fff;padding-block:clamp(40px,5vw,72px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(46px,7vw,84px);letter-spacing:.04em;color:#fff}
+.hero h1 span{color:var(--gold)}
+.full{font:600 clamp(17px,1.8vw,21px)/1.35 "Josefin Sans";color:#e9d9ae;margin:14px 0 22px;max-width:30ch}
+.hero p{color:#d3d9e8;font-size:18px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;font:600 16px "Josefin Sans";text-decoration:none;border:1.5px solid var(--gold)}
+.btn.g{background:var(--gold);color:#10264a}
+.btn.o{color:#fff}
+.btn:hover,.btn:focus-visible{filter:brightness(1.1);outline:2px solid #fff;outline-offset:2px}
+.fig{position:relative;aspect-ratio:4/5;max-height:560px;width:100%}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.pulse{animation:p 3.2s ease-in-out infinite}
+@keyframes p{50%{opacity:.35}}
+@media(prefers-reduced-motion:reduce){.pulse{animation:none}html{scroll-behavior:auto}}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:26px}
+.card h3{color:var(--gold2)}
+blockquote{margin:36px 0 0;padding:30px clamp(20px,4vw,48px);background:var(--navy);color:#fff;border-radius:14px;font:italic 500 clamp(22px,2.6vw,30px)/1.3 "Cormorant Garamond",Georgia,serif}
+blockquote small{display:block;margin-top:12px;font:15px "Source Sans 3";color:#c9cfe0;font-style:normal}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+.ico{width:44px;height:44px;margin-bottom:12px;color:var(--gold2)}
+.dark{background:var(--navy);color:#eef0f5}
+.dark .lead,.dark p{color:#c9d0e2}
+.lead{font-size:19px;color:var(--soft)}
+.ther{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2px;margin-top:26px;background:#24406f;border-radius:14px;overflow:hidden}
+.ther div{background:#132d57;padding:22px}
+.ther b{display:block;font:700 19px "Josefin Sans";color:#e9cf8c;margin-bottom:4px}
+.ther em{font-style:normal;color:#9fb0d4;font-size:14px}
+.note{font-size:14px;color:#9fb0d4;margin-top:16px}
+.org{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:10px}
+ol.cd{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+ol.cd li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+ol.cd span{color:var(--soft);font-size:15px;white-space:nowrap}
+.bod{display:grid;gap:14px}
+.scroll{overflow-x:auto;margin-top:22px;border:1px solid var(--line);border-radius:14px;background:var(--surf)}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 15px "Josefin Sans";color:var(--gold2);background:color-mix(in srgb,var(--gold) 9%,transparent)}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;white-space:nowrap}
+.yes{color:#2f7d4f;font-weight:600}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px;counter-reset:s}
+.steps div{border-top:3px solid var(--gold);padding-top:14px}
+.steps b{font-family:"Josefin Sans";font-size:18px}
+.contact{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,4vw,56px);align-items:start}
+form{display:grid;gap:14px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font:16px "Source Sans 3",sans-serif;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--surf);color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+button.btn{cursor:pointer;justify-self:start}
+#ok{color:var(--gold2);font-weight:600;min-height:1.4em}
+.info dt{font:600 15px "Josefin Sans";color:var(--gold2);margin-top:14px}
+.info dd{margin:2px 0 0}
+footer{background:var(--navy2);color:#b9c2d8;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
+footer strong{color:#fff;font-family:"Josefin Sans"}
+@media(max-width:900px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.hero .wrap,.two,.org,.contact{grid-template-columns:minmax(0,1fr)}.fig{max-height:380px;aspect-ratio:1}.links{margin-left:0;font-size:14px}}
+@media(max-width:600px){.grid3,.steps{grid-template-columns:minmax(0,1fr)}table{font-size:14px}th,td{padding:10px}.stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}.stack td{border:0;padding:4px 14px;white-space:normal}.stack td::before{content:attr(data-l);display:block;font:600 13px "Josefin Sans";color:var(--gold2)}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="#inicio"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#f5f2ec"/><path d="M8 20h10M10 20V9M16 20V9M8 8.5c0-2 2-2 2 0M18 8.5c0-2-2-2-2 0M9 8h8" stroke="#c39a3e" stroke-width="1.6" fill="none"/></svg>A<b>T</b>ENEA</a>
+  <div class="links"><a href="#nosotros">Nosotros</a><a href="#hacemos">Qué hacemos</a><a href="#neuromodulacion">Neuromodulación</a><a href="#organizacion">Organización</a><a href="#miembros">Hazte miembro</a><a href="#contacto">Contacto</a></div>
+</div></nav>
+
+<header class="hero band" id="inicio"><div class="wrap">
+  <div>
+    <h1>A<span>T</span>ENEA</h1>
+    <div class="full">Asociación Transdisciplinaria de Neurociencias Funcionales y Neuromodulación del Perú</div>
+    <p>Integramos asistencia, docencia e investigación para mejorar la calidad de vida de las personas con patología neurológica compleja.</p>
+    <p>Una comunidad abierta a toda disciplina que contribuya a comprender y modular el sistema nervioso.</p>
+    <div class="cta"><a class="btn g" href="#miembros">Hazte miembro</a><a class="btn o" href="#nosotros">Conoce la asociación</a></div>
+  </div>
+  <div class="fig" aria-label="Columna jónica dorada cuyo capitel se transforma en un circuito neuronal"><svg id="col"></svg></div>
+</div></header>
+
+<section class="band" id="nosotros"><div class="wrap">
+  <h2>Quiénes somos</h2>
+  <p class="lead">Somos una asociación civil sin fines de lucro con sede en Lima, fundada el 22 de julio de 2026 por profesionales de la salud, científicos y técnicos peruanos.</p>
+  <div class="two" style="margin-top:26px">
+    <div class="card"><h3>Misión</h3><p>Promover el desarrollo transdisciplinario de las neurociencias funcionales y la neuromodulación en el Perú, integrando la asistencia, la docencia y la investigación, con la finalidad última de mejorar la calidad de vida de las personas con patología neurológica compleja.</p></div>
+    <div class="card"><h3>Visión</h3><p>Consolidarnos como la entidad de referencia nacional y el interlocutor oficial ante las sociedades científicas internacionales, liderando estándares de calidad y programas formativos de alto nivel, y contribuyendo al avance global del conocimiento.</p></div>
+  </div>
+  <blockquote>“Atenea no es un colegio profesional cerrado, sino una comunidad de práctica y conocimiento abierta a toda persona cuyo quehacer confluya en la misión de comprender y modular el sistema nervioso para restaurar la salud y la función.”<small>Nuestro enfoque transdisciplinario: medicina, ciencias básicas, ingenierías y humanidades en diálogo.</small></blockquote>
+</div></section>
+
+<section class="band" id="hacemos" style="padding-top:0"><div class="wrap">
+  <h2>Qué hacemos</h2>
+  <p class="lead">Nuestras líneas de trabajo están alineadas con la International Neuromodulation Society (INS) y la World Society for Stereotactic and Functional Neurosurgery (WSSFN).</p>
+  <div class="grid3" id="fines"></div>
+</div></section>
+
+<section class="band dark" id="neuromodulacion"><div class="wrap">
+  <h2>¿Qué es la neuromodulación?</h2>
+  <p class="lead">Es un campo de la medicina que modula, de forma focal, activa y <strong>reversible</strong>, circuitos o estructuras del sistema nervioso alterados por una enfermedad o lesión. Utiliza estímulos eléctricos, químicos, magnéticos u optogenéticos mediante dispositivos implantados o externos, y la terapia puede ajustarse, suspenderse o retirarse según la respuesta de cada paciente.</p>
+  <div class="ther" id="ther"></div>
+  <p class="note">Información de carácter educativo. Cada caso debe ser evaluado por un equipo médico especializado.</p>
+</div></section>
+
+<section class="band" id="organizacion"><div class="wrap">
+  <h2>Organización</h2>
+  <div class="org">
+    <div><h3>Consejo Directivo</h3><p style="color:var(--soft)">Siete miembros elegidos por la Asamblea General para periodos de cuatro años.</p><ol class="cd" id="cd"></ol></div>
+    <div class="bod">
+      <div class="card"><h3>Asamblea General</h3><p>Órgano supremo de gobierno, conformado por todos los asociados hábiles. Se reúne en sesión ordinaria cada primer trimestre del año.</p></div>
+      <div class="card"><h3>Consejo Científico Asesor</h3><p>Maestros y figuras de renombre internacional que asesoran a la asociación y fortalecen sus vínculos con la comunidad científica global.</p></div>
+      <div class="card"><h3>Comisión de Ética</h3><p>Vela por los más altos estándares éticos y de excelencia clínica en el ejercicio de la especialidad.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="miembros" style="background:color-mix(in srgb,var(--gold) 8%,var(--bg))"><div class="wrap">
+  <h2>Hazte miembro</h2>
+  <p class="lead">Pueden unirse profesionales, científicos y técnicos de cualquier disciplina cuyo trabajo contribuya a los fines de la asociación.</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Categoría</th><th>Para quién</th><th>Voz y voto</th><th>Principales requisitos</th></tr></thead><tbody id="cat"></tbody></table></div>
+  <div class="steps">
+    <div><b>1. Solicitud</b><p>Carta que exponga tu motivación e interés en el campo.</p></div>
+    <div><b>2. Recomendación</b><p>Aval escrito de tres miembros titulares o fundadores.</p></div>
+    <div><b>3. Presentación</b><p>Conferencia de ingreso ante el Consejo Directivo (titulares y asociados).</p></div>
+    <div><b>4. Aprobación</b><p>Evaluación de credenciales y aprobación del Consejo Directivo.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="contacto"><div class="wrap contact">
+  <div>
+    <h2>Contacto</h2>
+    <p class="lead">Escríbenos para consultas sobre membresía, actividades académicas o convenios institucionales.</p>
+    <form id="f">
+      <label for="n">Nombre completo<input id="n" required autocomplete="name"></label>
+      <label for="e">Correo electrónico<input id="e" type="email" required autocomplete="email"></label>
+      <label for="t">Motivo<select id="t"><option>Quiero ser miembro</option><option>Actividades académicas</option><option>Convenios e instituciones</option><option>Pacientes y familias</option><option>Otro</option></select></label>
+      <label for="m">Mensaje<textarea id="m" rows="4" required></textarea></label>
+      <button class="btn g" type="submit">Enviar mensaje</button>
+      <div id="ok" role="status"></div>
+    </form>
+  </div>
+  <div class="card info">
+    <h3>Sede</h3><p>Lima, Perú</p>
+    <dl>
+      <dt>Correo</dt><dd>contacto@atenea.org.pe</dd>
+      <dt>Redes sociales</dt><dd>Facebook · LinkedIn · Instagram</dd>
+      <dt>Publicaciones</dt><dd>Nuestro órgano oficial de difusión científica publicará trabajos originales, revisiones y casos clínicos.</dd>
+    </dl>
+    <p class="note" style="color:var(--soft)">Correo y redes de ejemplo, pendientes de confirmar.</p>
+  </div>
+</div></section>
+
+<footer class="band" style="padding-block:28px"><div class="wrap">
+  <div><strong>ATENEA</strong><br>Asociación Transdisciplinaria de Neurociencias Funcionales y Neuromodulación del Perú</div>
+  <div>Asociación civil sin fines de lucro · Lima, Perú · © 2026</div>
+</div></footer>
+
+<script>
+{
+const ic={
+ edu:'<path d="M4 18 22 9l18 9-18 9z M12 22v9c0 3 20 3 20 0v-9" />',
+ inv:'<circle cx="19" cy="19" r="10"/><path d="M27 27l10 10"/>',
+ gui:'<path d="M12 6h16l6 6v26H12z M17 18h12 M17 24h12 M17 30h8"/>',
+ sal:'<path d="M18 6h8v12h12v8H26v12h-8V26H6v-8h12z"/>',
+ pac:'<circle cx="16" cy="13" r="5"/><circle cx="30" cy="15" r="4"/><path d="M6 36c0-7 5-11 10-11s10 4 10 11 M25 36c0-5 2-9 5-9s7 3 7 9"/>',
+ int:'<circle cx="22" cy="22" r="15"/><path d="M7 22h30 M22 7c-6 7-6 23 0 30 M22 7c6 7 6 23 0 30"/>'
+};
+const fines=[
+ ['edu','Formación continua','Cursos, talleres, congresos y programas de entrenamiento, con especial apoyo a jóvenes profesionales e investigadores.'],
+ ['inv','Investigación','Investigación básica, traslacional y clínica, estudios multicéntricos y un registro nacional de procedimientos.'],
+ ['gui','Guías y estándares','Guías de práctica clínica, protocolos y estándares de calidad adaptados a la realidad peruana.'],
+ ['sal','Asesoría en salud pública','Órgano de consulta ante el MINSA, EsSalud y colegios profesionales, y evaluación de tecnologías sanitarias.'],
+ ['pac','Pacientes y familias','Información responsable sobre beneficios, alcances, limitaciones y riesgos de estas terapias.'],
+ ['int','Vínculo internacional','Representación ante la INS y la WSSFN, e intercambio con líderes del campo y congresos mundiales.']
+];
+document.getElementById('fines').innerHTML=fines.map(f=>`<div class="card"><svg class="ico" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">${ic[f[0]]}</svg><h3>${f[1]}</h3><p>${f[2]}</p></div>`).join('');
+
+const ther=[
+ ['Estimulación cerebral profunda','DBS, Deep Brain Stimulation','Electrodos implantados en estructuras profundas del cerebro que regulan su actividad.'],
+ ['Estimulación medular','SCS, Spinal Cord Stimulation','Estimulación de la médula espinal, usada con frecuencia en el manejo del dolor crónico.'],
+ ['Estimulación de nervios periféricos','PNS, Peripheral Nerve Stimulation','Modulación directa de nervios fuera del sistema nervioso central.'],
+ ['Bombas de infusión intratecal','Administración de fármacos','Liberación controlada de medicamentos en el líquido que rodea la médula.'],
+ ['Radiocirugía estereotáxica','Sin incisión','Radiación de alta precisión dirigida a un punto exacto, guiada por imagen.'],
+ ['Procedimientos ablativos','Talamotomía, palidotomía, HIFU','Tratamientos focales, incluido el ultrasonido focalizado de alta intensidad.']
+];
+document.getElementById('ther').innerHTML=ther.map(t=>`<div><b>${t[0]}</b><em>${t[1]}</em><p style="margin:8px 0 0">${t[2]}</p></div>`).join('');
+
+const cd=['Presidente','Vicepresidente','Secretario','Tesorero','Director de Ciencia e Integración de Saberes','Director de Publicaciones y Comunicación Científica','Director de Medios Digitales y Marketing'];
+document.getElementById('cd').innerHTML=cd.map(c=>`<li>${c}<span>Por anunciar</span></li>`).join('');
+
+const cat=[
+ ['Titular','Profesionales con contribución activa al campo (publicaciones, investigación, práctica o docencia)','<span class="yes">Voz y voto</span>','Título universitario, aval de 3 miembros, conferencia de ingreso, cuota de ingreso'],
+ ['Asociado','Profesionales graduados en áreas afines que aún no cumplen los requisitos de titular','Voz','Título universitario, aval de 3 miembros, conferencia de ingreso. Puede pasar a titular tras 4 años'],
+ ['En formación','Residentes, fellows y estudiantes de los últimos ciclos','Voz','Constancia de estudios y aval de 3 miembros. Sin cuota de ingreso'],
+ ['Honorario','Personas con aportes excepcionales al campo','Voz','Designación de la Asamblea General'],
+ ['Emérito','Titulares jubilados con 15 años de participación activa','<span class="yes">Voz y voto</span>','Designación de la Asamblea General']
+];
+document.getElementById('cat').innerHTML=cat.map(r=>`<tr><td data-l="Categoría">${r[0]}</td><td data-l="Para quién">${r[1]}</td><td data-l="Voz y voto">${r[2]}</td><td data-l="Requisitos">${r[3]}</td></tr>`).join('');
+
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').textContent='Gracias. Este formulario es de muestra y todavía no envía mensajes.';});
+
+const s=document.getElementById('col');
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const draw=()=>{
+ const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;seed=7;
+ const cx=W/2,cw=Math.min(W*.2,90),top=H*.42,base=H*.95,fl=6;
+ let g=`<defs><linearGradient id="gd" x1="0" x2="1"><stop offset="0" stop-color="#8f6b22"/><stop offset=".45" stop-color="#e8cc84"/><stop offset="1" stop-color="#a07a2c"/></linearGradient><radialGradient id="mb" cx=".5" cy=".45" r=".55"><stop offset="0" stop-color="#ffffff" stop-opacity=".16"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient></defs>`;
+ g+=`<circle cx="${cx}" cy="${H*.4}" r="${Math.min(W,H)*.47}" fill="url(#mb)"/>`;
+ // circuit traces from capital
+ const nodes=[];let tr='';
+ for(let i=0;i<16;i++){
+  const side=i%2?1:-1,sx=cx+side*cw*(.4+rnd()*.5),sy=top-6;
+  let x=sx,y=sy,d=`M${x} ${y}`;
+  const steps=2+Math.floor(rnd()*3);
+  for(let k=0;k<steps;k++){
+   const up=H*(.05+rnd()*.08);y-=up;d+=`V${y}`;
+   const dx=side*W*(.04+rnd()*.1);x+=dx;y-=Math.abs(dx)*.6;d+=`L${x} ${y}`;
+  }
+  x=Math.max(14,Math.min(W-14,x));y=Math.max(14,y);
+  tr+=`<path d="${d}" />`;nodes.push([x,y,i]);
+ }
+ g+=`<g fill="none" stroke="#c39a3e" stroke-width="1.6" opacity=".85">${tr}</g>`;
+ g+=nodes.map(n=>`<circle class="${n[2]%3?'':'pulse'}" style="animation-delay:${(n[2]%5)*.5}s" cx="${n[0]}" cy="${n[1]}" r="${n[2]%4?4:6}" fill="#10264a" stroke="#e8cc84" stroke-width="2"/>`).join('');
+ // shaft
+ g+=`<rect x="${cx-cw/2}" y="${top+H*.07}" width="${cw}" height="${base-top-H*.1}" fill="url(#gd)"/>`;
+ for(let i=1;i<fl;i++){const x=cx-cw/2+cw*i/fl;g+=`<line x1="${x}" x2="${x}" y1="${top+H*.08}" y2="${base-H*.04}" stroke="#7a5a1c" stroke-opacity=".45" stroke-width="2"/>`;}
+ // capital with volutes
+ const vw=cw*1.9,vy=top+H*.035,vr=cw*.3;
+ g+=`<rect x="${cx-vw/2}" y="${top}" width="${vw}" height="${H*.025}" rx="3" fill="url(#gd)"/>`;
+ g+=`<path d="M${cx-vw/2+vr} ${vy}H${cx+vw/2-vr}" stroke="url(#gd)" stroke-width="${vr*.9}"/>`;
+ [-1,1].forEach(sd=>{const x=cx+sd*(vw/2-vr);g+=`<circle cx="${x}" cy="${vy+vr*.2}" r="${vr}" fill="url(#gd)"/><path d="M${x} ${vy+vr*.2}m-${vr*.55} 0a${vr*.55} ${vr*.55} 0 1 1 ${vr*.55} ${vr*.55}a${vr*.32} ${vr*.32} 0 1 1 -${vr*.3} -${vr*.4}" fill="none" stroke="#6b4e17" stroke-width="2.2"/>`;});
+ g+=`<rect x="${cx-cw*.62}" y="${top+H*.06}" width="${cw*1.24}" height="${H*.015}" fill="#e8cc84"/>`;
+ // base
+ g+=`<rect x="${cx-cw*.7}" y="${base-H*.04}" width="${cw*1.4}" height="${H*.02}" rx="3" fill="url(#gd)"/><rect x="${cx-cw*.85}" y="${base-H*.02}" width="${cw*1.7}" height="${H*.02}" fill="#a07a2c"/>`;
+ g+=`<ellipse cx="${cx}" cy="${base+4}" rx="${cw*1.3}" ry="5" fill="#000" opacity=".3"/>`;
+ s.innerHTML=g;
+};
+const ro=new ResizeObserver(draw);ro.observe(s);
+}
+</script>
+</body>
+</html>
