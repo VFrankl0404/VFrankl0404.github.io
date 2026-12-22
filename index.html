@@ -1286,6 +1286,7 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
 .cartel-grid > * { pointer-events: auto; }
 .cartel .hero-brain canvas { pointer-events: auto; }
 </style>
+<link rel="stylesheet" href="css/sitio3d.css">
 </head>
 <body>
 
@@ -1297,6 +1298,7 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
       <a href="#publicaciones" data-en="Publications">Publicaciones</a>
       <a href="#escenario" data-en="Global stage">Escenario</a>
       <a href="#mapa" data-en="Map">Mapa</a>
+      <a href="#atlas" data-en="3D atlas">Atlas 3D</a>
       <a href="#lineas" data-en="Research">Líneas</a>
       <a href="#proyectos" data-en="Projects">Proyectos</a>
       <a href="#trayectoria" data-en="Career">Trayectoria</a>
@@ -1333,6 +1335,7 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
       <p class="hero-role"><span data-en="Physician and RENACYT Level IV researcher. Director of the Neuroscience Research Center (CENEURO) and Secretary of the Section on Disaster Psychiatry of the World Psychiatric Association.">Médico cirujano e investigador RENACYT nivel IV. Director del Centro de Investigación en Neurociencias (CENEURO) y secretario de la Sección de Psiquiatría de Desastres de la World Psychiatric Association.</span></p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#escena-01"><span data-en="See the publications">Ver las publicaciones</span></a>
+        <a class="btn btn-ghost btn-3d" href="#atlas"><span data-en="Explore the 3D atlas">Explorar el atlas 3D</span></a>
         <a class="btn btn-ghost" href="cv.pdf">
           <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m0 0L4.5 6.5M8 10l3.5-3.5M2.5 13.5h11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/></svg>
           <span data-en="Download CV (PDF)">Descargar CV (PDF)</span>
@@ -1468,8 +1471,24 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
         <h3><span data-en="From Cusco to the world">De Cusco al mundo</span></h3>
         <p><span data-en="Co-authors, training institutions and congress venues, placed at their true latitude and longitude.">Coautores, instituciones de formación y sedes de congreso, situados por su latitud y longitud reales.</span></p>
       </div>
+      <div class="globo" id="globo" data-reveal="fade">
+        <div class="gb-stage gl-host" id="gb-stage" tabindex="0" role="application" aria-label="Globo terráqueo con Cusco como origen y arcos hacia las ciudades de la red. Flechas: girar. Las ciudades también están en la lista." data-en-aria-label="Globe with Cusco as the origin and arcs to the cities of the network. Arrow keys: rotate. The cities are also in the list.">
+          <p class="x-load"><span data-en="Loading globe">Cargando globo</span></p>
+          <div class="gb-labels" id="gb-labels"></div>
+          <div class="gb-hud">
+            <button type="button" class="x-btn" id="gb-spin" aria-pressed="true"><span data-en="Rotation">Rotación</span></button>
+            <button type="button" class="x-btn" id="gb-home"><span data-en="Initial view">Vista inicial</span></button>
+          </div>
+          <p class="gb-help"><span data-en="Drag to turn · click a city">Arrastre para girar · clic en una ciudad</span></p>
+        </div>
+        <div class="gb-side">
+          <div class="gb-list" id="gb-list"></div>
+          <div class="gb-detail" id="gb-detail" aria-live="polite"></div>
+          <p class="gb-credit"><span data-en="Coastlines: Natural Earth, public domain.">Líneas de costa: Natural Earth, dominio público.</span></p>
+        </div>
+      </div>
       <div class="wmap-scroll" style="margin-top:1.5rem" data-reveal data-draw><svg class="wmap" id="wmap" viewBox="0 0 1000 640" role="img" aria-label="Mapa de coordenadas con Cusco conectado a Lima, Buenos Aires, College Station, Boston, Moscú, Valencia, Ciudad de México, Praga y Estocolmo" data-en-aria-label="Coordinate chart with Cusco connected to Lima, Buenos Aires, College Station, Boston, Moscow, Valencia, Mexico City, Prague and Stockholm"></svg></div>
-      <p class="keyline" style="margin-top:0.9rem"><span><i class="home"></i><span data-en="Home base: CENEURO, Cusco">Sede: CENEURO, Cusco</span></span><span><i></i><span data-en="Co-authors and training">Coautores y formación</span></span><span><i class="cong"></i><span data-en="World Congress of Psychiatry">Congreso Mundial de Psiquiatría</span></span></p>
+      <p class="keyline" style="margin-top:0.9rem"><span><i class="home"></i><span data-en="Home base: CENEURO, Cusco">Sede: CENEURO, Cusco</span></span><span><i></i><span data-en="Co-authors and training">Coautores y formación</span></span><span><i class="cong sq"></i><span data-en="World Congress of Psychiatry">Congreso Mundial de Psiquiatría</span></span></p>
     </div>
   </div>
 </section>
@@ -1627,7 +1646,23 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
 <p class="esc-find"><span data-en="Thirty-six adults with severe depression and suicidal ideation received accelerated iTBS for five days: 180,000 pulses over the left dorsolateral prefrontal cortex. Mean HAM-D fell from 38.89 to 13.61 and held at 12.36 at six months. 68% finished without depressive symptoms (MADRS), and suicidal ideation resolved in most by day 3.">Treinta y seis adultos con depresión grave e ideación suicida recibieron iTBS acelerada durante cinco días: 180 000 pulsos sobre la corteza prefrontal dorsolateral izquierda. La HAM-D media pasó de 38,89 a 13,61 y se mantuvo en 12,36 a los seis meses. El 68 % terminó sin síntomas depresivos (MADRS) y la ideación suicida se resolvió en la mayoría al tercer día.</span></p>
 <p class="esc-note"><span data-en="“Pururauka” evokes the Inca legend of the stones that turn into warriors.">«Pururauka» evoca la leyenda inca de las piedras que se convierten en guerreros.</span></p>
 <div class="esc-ref"><p class="esc-ref-h"><span data-en="Reference">Referencia</span></p><p class="cite"><b class="fa">Virto-Farfan H</b>, Virto C, Tafet GE. Accelerated Theta Burst Stimulation Transcranial Magnetic Stimulation (iTBS-TMS) Pururauka program for severe depressive episode and suicide ideation. <i>Brain Behav Immun Health</i>. 2026;51:101154. <a class="doi-l" href="https://doi.org/10.1016/j.bbih.2025.101154" target="_blank" rel="noopener">doi:10.1016/j.bbih.2025.101154</a></p><p class="esc-links"><a class="lk doi" href="https://doi.org/10.1016/j.bbih.2025.101154" target="_blank" rel="noopener">DOI</a><a class="lk" href="https://pubmed.ncbi.nlm.nih.gov/41479555/" target="_blank" rel="noopener">PubMed</a><a class="lk" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12753492/" target="_blank" rel="noopener">PMC</a></p></div>
-</div><div class="esc-vis"><figure class="plate short"><div class="pimg"><img loading="lazy" src="img/hq/pururauka_protocol.jpg" width="2105" height="1437" alt="Protocolo Pururauka: sesiones diarias de iTBS y posición de la bobina sobre la corteza prefrontal" data-en-alt="Pururauka protocol: daily iTBS sessions and coil position over the prefrontal cortex"></div><figcaption><span data-en="Pururauka accelerated iTBS protocol and coil position. Figure from the article.">Protocolo Pururauka de iTBS acelerada y posición de la bobina. Figura del artículo.</span></figcaption></figure><div class="vis" data-vis="puru"></div></div></div></article>
+</div><div class="esc-vis"><div class="p3d" id="p3d">
+<div class="p3d-stage gl-host" id="p3d-stage" tabindex="0" role="application" aria-label="Animación 3D del protocolo Pururauka: una bobina en figura de ocho sobre la corteza prefrontal dorsolateral izquierda. Flechas: girar. Espacio: reproducir o pausar." data-en-aria-label="3D animation of the Pururauka protocol: a figure-of-eight coil over the left dorsolateral prefrontal cortex. Arrow keys: rotate. Space: play or pause.">
+<p class="x-load"><span data-en="Loading 3D scene">Cargando escena 3D</span></p>
+<div class="p3d-hud" aria-hidden="true">
+<p class="p3d-day"><span id="p3d-day-k"></span><b id="p3d-day-n"></b></p>
+<p class="p3d-count"><b id="p3d-pulses">0</b><span id="p3d-pulses-k"></span></p>
+<div class="p3d-tag" id="p3d-tag-r"><span></span></div>
+<div class="p3d-tag coil" id="p3d-tag-c"><span></span></div>
+</div>
+</div>
+<div class="p3d-chart" id="p3d-chart"></div>
+<div class="p3d-ctl">
+<button type="button" class="x-btn" id="p3d-play" aria-pressed="false">Reproducir</button>
+<input type="range" id="p3d-range" min="0" max="1000" step="1" value="0" aria-label="Línea de tiempo del protocolo: cinco días y seguimiento a seis meses" data-en-aria-label="Protocol timeline: five days and six-month follow-up">
+</div>
+<p class="p3d-note"><span data-en="Schematic animation. The pulse count, the five days and the HAM-D means are those of the article; the pace of the bursts, the spread of pulses across days and the exact coil position are illustrative. The line joins the published means (baseline, day 5 and six months).">Animación esquemática. El número de pulsos, los cinco días y las medias de HAM-D son los del artículo; el ritmo de las ráfagas, el reparto de pulsos por día y la posición exacta de la bobina son ilustrativos. La línea une las medias publicadas (inicio, día 5 y seis meses).</span></p>
+</div><figure class="plate short"><div class="pimg"><img loading="lazy" src="img/hq/pururauka_protocol.jpg" width="2105" height="1437" alt="Protocolo Pururauka: sesiones diarias de iTBS y posición de la bobina sobre la corteza prefrontal" data-en-alt="Pururauka protocol: daily iTBS sessions and coil position over the prefrontal cortex"></div><figcaption><span data-en="Pururauka accelerated iTBS protocol and coil position. Figure from the article.">Protocolo Pururauka de iTBS acelerada y posición de la bobina. Figura del artículo.</span></figcaption></figure><div class="vis" data-vis="puru"></div></div></div></article>
 <article class="escena" id="escena-02" data-pub="4" data-cut="cortina" data-meta="Neuromodulation · 2026 · Línea II · Estrés y trauma" data-meta-en="Neuromodulation · 2026 · Line II · Stress and trauma" data-line="2" data-hook="5" data-hook-en="5" data-q="¿Se puede modificar un recuerdo después de reactivarlo?" data-q-en="Can a memory be modified after it is reactivated?" data-t="Reescribir un recuerdo reactivado" data-t-en="Rewriting a reactivated memory" aria-labelledby="esc-t-02">
 <div class="wrap"><div class="esc-copy">
 <p class="esc-kicker"><span class="no"><span data-en="Publication">Publicación</span> 02</span><span><span data-en="Line II · Stress and trauma">Línea II · Estrés y trauma</span></span><span class="jbadge q1">Q1</span></p>
@@ -2027,7 +2062,7 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
 </article>
 
 <!-- G · Atlas -->
-<article class="case scene grain" id="atlas">
+<article class="case scene grain" id="atlas-manuscrito">
   <div class="wrap">
     <div class="case-text">
       <p class="case-meta" data-reveal><span>CENEURO</span><span class="jbadge"><span data-en="Manuscript submitted">Manuscrito enviado</span></span></p>
@@ -2048,6 +2083,7 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
       <div class="brain-slot" id="atlas-slot" data-brain-slot data-reveal="fade"></div>
       <div class="sys-chips" id="sys-chips" role="group" aria-label="Sistemas del atlas" data-en-aria-label="Atlas systems"></div>
       <p class="panel-note"><span data-en="Drag to rotate. Choose a system to highlight it.">Arrastre para girar. Elija un sistema para resaltarlo.</span></p>
+      <p class="atlas-cta"><a class="btn btn-primary" href="#atlas"><span data-en="Explore the atlas region by region">Explorar el atlas región por región</span></a></p>
       <figure class="plate" data-reveal="wipe">
         <div class="pimg"><img loading="lazy" src="img/atlas/01_Figure1_manuscrito.jpg" width="2130" height="1920" alt="Figura 1 del manuscrito: sistemas del atlas en 3D y mapa cortical de densidad del receptor 5-HT1A" data-en-alt="Figure 1 of the manuscript: atlas systems in 3D and cortical map of 5-HT1A receptor density"></div>
         <figcaption><span data-en="Figure 1 of the manuscript.">Figura 1 del manuscrito.</span></figcaption>
@@ -2055,6 +2091,53 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
     </div>
   </div>
 </article>
+</div>
+<div class="view" data-view="atlas">
+<!-- ============ Atlas 3D explorable ============ -->
+<section class="atlas3d scene grain" id="atlas3d" aria-labelledby="ax-h">
+  <div class="ax-head"><div class="wrap">
+    <div>
+      <p class="kicker"><span data-en="CENEURO · Multiscale atlas of the stress system">CENEURO · Atlas multiescala del sistema de estrés</span></p>
+      <h2 id="ax-h"><span data-en="3D atlas">Atlas 3D</span></h2>
+    </div>
+    <p class="ax-lede"><span data-en="The brain of this site, region by region: seven anatomical systems taken from open-licence atlases. Each structure shows its source atlas and, where there is one, the publication that studies it.">El cerebro de este sitio, región por región: siete sistemas anatómicos tomados de atlas de licencia abierta. Cada estructura muestra su atlas de origen y, cuando la hay, la publicación que la estudia.</span></p>
+  </div></div>
+  <div class="ax-body">
+    <div class="ax-side">
+      <div class="ax-tools">
+        <input class="ax-search" id="ax-search" type="search" autocomplete="off" spellcheck="false" placeholder="Buscar región" data-en-placeholder="Search region" aria-label="Buscar una región del atlas" data-en-aria-label="Search for an atlas region">
+        <div class="ax-chips" id="ax-chips" role="group" aria-label="Filtrar por sistema" data-en-aria-label="Filter by system"></div>
+        <p class="ax-count" id="ax-count" role="status"></p>
+      </div>
+      <nav class="ax-list" id="ax-list" aria-label="Regiones del atlas" data-en-aria-label="Atlas regions"></nav>
+    </div>
+    <div class="ax-stage gl-host" id="ax-stage" tabindex="0" role="application" aria-label="Atlas cerebral en 3D. Flechas: girar. Más y menos: acercar y alejar. Inicio: vista inicial. Las regiones también están en la lista." data-en-aria-label="3D brain atlas. Arrow keys: rotate. Plus and minus: zoom. Home: initial view. The regions are also in the list.">
+      <div class="stone" aria-hidden="true"></div>
+      <div class="gl-fallback"><img src="img/atlas/02_publico_atlas_detallado.jpg" alt="Vista fija del atlas 3D del sistema de estrés" data-en-alt="Still view of the 3D atlas of the stress system" loading="lazy"><p><span data-en="This browser cannot draw the 3D view. The list and the region cards still work.">Este navegador no puede dibujar la vista 3D. La lista y las fichas de región siguen funcionando.</span></p></div>
+      <p class="x-load"><span data-en="Loading 3D atlas">Cargando atlas 3D</span></p>
+      <div class="ax-hud">
+        <button type="button" class="x-btn" id="ax-home"><span data-en="Initial view">Vista inicial</span></button>
+        <button type="button" class="x-btn" id="ax-tour-btn" aria-pressed="false"><span data-en="Guided tour">Recorrido</span></button>
+        <button type="button" class="x-btn" id="ax-shell" aria-pressed="true"><span data-en="Outer shell">Cáscara</span></button>
+        <span class="sp"></span>
+        <button type="button" class="x-btn sq" id="ax-zin" aria-label="Acercar" data-en-aria-label="Zoom in">+</button>
+        <button type="button" class="x-btn sq" id="ax-zout" aria-label="Alejar" data-en-aria-label="Zoom out">−</button>
+      </div>
+      <div class="ax-tip" id="ax-tip" role="status"></div>
+      <div class="ax-mark" id="ax-mark" aria-hidden="true"></div>
+      <div class="ax-tour" id="ax-tour" aria-live="polite" hidden></div>
+      <p class="ax-help"><span data-en="Drag to orbit · wheel or pinch to zoom · click a region">Arrastre para orbitar · rueda o pellizco para acercar · clic en una región</span></p>
+    </div>
+    <aside class="ax-panel" id="ax-panel" aria-live="polite" aria-label="Ficha de la región" data-en-aria-label="Region card"></aside>
+  </div>
+  <div class="ax-credit"><div class="wrap">
+    <div>
+      <p><span data-en="<b>Sources.</b> Redistributable subset of the multiscale atlas of the human stress system (Virto-Farfan et al., manuscript submitted), built only from published open-licence atlases:"><b>Fuentes.</b> Subconjunto redistribuible del atlas multiescala del sistema de estrés humano (Virto-Farfan et al., manuscrito enviado), construido solo con atlas publicados de licencia abierta:</span></p>
+      <ul id="ax-fuentes"></ul>
+    </div>
+    <p><a href="#atlas-manuscrito"><span data-en="About the manuscript">Sobre el manuscrito</span></a></p>
+  </div></div>
+</section>
 </div>
 <div class="view" data-view="proyectos">
 <!-- ============ 3. Proyectos ============ -->
@@ -2301,11 +2384,6 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
 <div class="intro" id="intro" hidden></div>
 <div class="intro-ui" id="intro-ui" hidden>
   <span class="intro-lb t"></span><span class="intro-lb b"></span>
-  <div class="intro-fig" id="intro-fig" aria-hidden="true">
-    <figure><img data-src="img/hq/pururauka_protocol.jpg" alt=""></figure>
-    <figure><img data-src="img/hq/pnie_axial_dissection.jpg" alt=""></figure>
-    <figure><img data-src="img/atlas/01_Figure1_manuscrito.jpg" alt=""></figure>
-  </div>
   <p class="intro-sys" id="intro-sys" aria-hidden="true"></p>
   <div class="intro-title" id="intro-title" aria-hidden="true"><span>Dr. Carlos Hesed</span><strong>Virto Farfan</strong><em><span data-en="Clinical neuroscience · Neuromodulation · Psychiatry">Neurociencia clínica · Neuromodulación · Psiquiatría</span></em></div>
   <button type="button" class="intro-skip" id="intro-skip"><span data-en="Skip intro">Saltar intro</span></button>
@@ -2764,6 +2842,7 @@ window.__GRAPH = {"n":[["Carlos Hesed Virto Farfan","Carlos Hesed Virto Farfan",
       geo.setAttribute('position', new T.BufferAttribute(arr, 3));
       geo.setIndex(new T.BufferAttribute(idx, 1));
       geo.computeVertexNormals();
+      (api.geo = api.geo || {})[m.id] = geo;
       var mesh;
       if (m.sistema === 'contexto') { mesh = new T.Mesh(geo, shellMat); mesh.renderOrder = 5; }
       else {
@@ -2812,6 +2891,7 @@ window.__GRAPH = {"n":[["Carlos Hesed Virto Farfan","Carlos Hesed Virto Farfan",
     var dragging = false, lastDrag = 0, px = 0, py = 0;
     function draw(dt) {
       elapsed += dt;
+      if (api.onFrame) api.onFrame(dt);
       if (dt && !dragging && (performance.now() - lastDrag > 2600)) pivot.rotation.y += dt * 0.12;
       if (targetMesh && (!focused || focused === 'pfc' || focused === 'dlpfc')) targetMesh.material.emissiveIntensity = 0.55 + 0.45 * Math.sin(elapsed * 2.4);
       renderer.render(scene, camera);
@@ -2847,6 +2927,7 @@ window.__GRAPH = {"n":[["Carlos Hesed Virto Farfan","Carlos Hesed Virto Farfan",
     });
     ['pointerup', 'pointercancel', 'pointerleave'].forEach(function (n) { canvas.addEventListener(n, function () { dragging = false; lastDrag = performance.now(); }); });
 
+    api.x = { scene: scene, camera: camera, pivot: pivot, inner: inner, structs: structs, shellMat: shellMat, kick: function () { kick(); } };
     api.snapshot = function (focus) {
       if (!api.ready) return null;
       try {
@@ -2908,7 +2989,7 @@ window.__GRAPH = {"n":[["Carlos Hesed Virto Farfan","Carlos Hesed Virto Farfan",
   var views = {}; qsa('.view').forEach(function (v) { views[v.getAttribute('data-view')] = v; });
   var NAMES = {
     inicio: ['Inicio', 'Home'], trabajos: ['Trabajos destacados', 'Featured work'], escenario: ['Escenario internacional', 'Global stage'], mapa: ['Mapa de la investigación', 'Research map'],
-    lineas: ['Líneas de investigación', 'Research lines'], publicaciones: ['Publicaciones', 'Publications'], proyectos: ['Proyectos', 'Projects'], trayectoria: ['Formación y trayectoria', 'Education and career'], contacto: ['Contacto', 'Contact']
+    atlas: ['Atlas 3D', '3D atlas'], lineas: ['Líneas de investigación', 'Research lines'], publicaciones: ['Publicaciones', 'Publications'], proyectos: ['Proyectos', 'Projects'], trayectoria: ['Formación y trayectoria', 'Education and career'], contacto: ['Contacto', 'Contact']
   };
   var curtain = document.getElementById('curtain'), curtainLabel = document.getElementById('curtain-label');
   var hero = document.querySelector('.hero');
@@ -2947,13 +3028,20 @@ window.__GRAPH = {"n":[["Carlos Hesed Virto Farfan","Carlos Hesed Virto Farfan",
     if (r.view === current) { jump(r.el); return; }
     window.clearTimeout(timer);
     if (instant || reduce || !curtain) { swap(r.view, r.el, instant); return; }
-    curtainLabel.textContent = NAMES[r.view][L() === 'en' ? 1 : 0];
-    curtain.className = 'curtain in';
+    /* transición de cámara: la vista que sale se acerca y se desvanece; la que entra asienta desde atrás (< 600 ms) */
+    var old = views[current], vh = window.innerHeight;
+    Object.keys(views).forEach(function (k) { views[k].classList.remove('cam-out', 'cam-in'); });
+    curtainLabel.textContent = '→ ' + (NAMES[r.view] || [r.view, r.view])[L() === 'en' ? 1 : 0];
+    curtain.className = 'curtain slate'; void curtain.offsetWidth; curtain.className = 'curtain slate on';
+    if (old) { old.style.transformOrigin = '50% ' + Math.round(window.scrollY + vh / 2 - old.offsetTop) + 'px'; old.classList.add('cam-out'); }
     timer = window.setTimeout(function () {
+      if (old) { old.classList.remove('cam-out'); old.style.transformOrigin = ''; }
       swap(r.view, r.el);
-      curtain.className = 'curtain out';
-      timer = window.setTimeout(function () { curtain.className = 'curtain'; }, 560);
-    }, 470);
+      var v = views[r.view];
+      v.style.transformOrigin = '50% ' + Math.round(window.scrollY + vh / 2 - v.offsetTop) + 'px';
+      v.classList.add('cam-in');
+      timer = window.setTimeout(function () { v.classList.remove('cam-in'); v.style.transformOrigin = ''; curtain.className = 'curtain'; }, 390);
+    }, 185);
   }
   window.addEventListener('hashchange', function () { show(parse()); });
   /* used by the publication links and filters: make the element's view visible at once */
@@ -2978,17 +3066,16 @@ window.__GRAPH = {"n":[["Carlos Hesed Virto Farfan","Carlos Hesed Virto Farfan",
     try { window.sessionStorage.setItem('introSeen', '1'); } catch (e) {}
     var host = document.getElementById('brain');
     var sys = document.getElementById('intro-sys'), title = document.getElementById('intro-title'), bar = document.getElementById('intro-bar');
-    var figs = qsa('#intro-fig figure');
     var timers = [], ended = false, t = 0;
     function at(ms, fn) { timers.push(window.setTimeout(function () { if (!ended) fn(); }, ms)); }
     bg.hidden = false; ui.hidden = false;
-    qsa('#intro-fig img').forEach(function (im) { im.src = im.getAttribute('data-src'); });
     document.body.classList.add('intro-on');
     host.classList.add('intro-mode'); host.style.opacity = '0';
     document.body.appendChild(host);
     function end(fast) {
       if (ended) return; ended = true;
       timers.forEach(window.clearTimeout);
+      if (parts) parts.finish();
       Brain.focus(null);
       bg.classList.add('off'); ui.classList.add('off');
       host.classList.remove('intro-mode'); host.style.opacity = '';
@@ -3000,24 +3087,25 @@ window.__GRAPH = {"n":[["Carlos Hesed Virto Farfan","Carlos Hesed Virto Farfan",
     document.getElementById('intro-skip').addEventListener('click', function () { end(true); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') end(true); });
     window.addEventListener('hashchange', function () { end(true); });
+    var parts = null;
     function run() {
       var hasBrain = Brain.ready && !Brain.failed;
-      var total = (hasBrain ? 3300 : 300) + 2000 + 1700;
+      /* tráiler: las partículas convergen a los vértices del atlas, la cámara se acerca, se enciende la diana y entra el cartel (≈ 7,4 s) */
+      var total = (hasBrain ? 4700 : 300) + 2700;
+      title.classList.add('cartel');
       bar.style.transition = 'transform ' + total + 'ms linear'; bar.style.transform = 'scaleX(1)';
+      function say(txt) { sys.classList.remove('on'); window.setTimeout(function () { if (ended) return; sys.textContent = txt; sys.classList.add('on'); }, 90); }
       if (hasBrain) {
         host.style.opacity = '1';
-        ['pfc', 'limbico', 'hipotalamo', 'tronco', 'cerebelo'].forEach(function (k, i) {
-          at(t + 600 + i * 540, function () { Brain.focus(k); sys.classList.remove('on'); window.setTimeout(function () { sys.textContent = sysName(k); sys.classList.add('on'); }, 90); });
-        });
-        t += 600 + 5 * 540;
-        at(t, function () { Brain.focus(null); sys.classList.remove('on'); host.style.opacity = '0.16'; });
+        parts = window.__fx3d && window.__fx3d.introParticles ? window.__fx3d.introParticles() : null;
+        if (parts) parts.play(3300);
+        at(500, function () { say(L() === 'en' ? 'Atlas of the human stress system' : 'Atlas del sistema de estrés humano'); });
+        at(3900, function () { Brain.focus('dlpfc'); say(L() === 'en' ? 'DLPFC · TMS target' : 'CPFDL · diana de TMS'); });
+        t += 4700;
+        at(t, function () { Brain.focus(null); sys.classList.remove('on'); host.style.opacity = '0.3'; });
       } else t += 300;
-      figs.forEach(function (f, i) {
-        at(t + i * 640, function () { figs.forEach(function (o) { o.classList.remove('on'); }); f.classList.add('on'); });
-      });
-      t += figs.length * 640 + 80;
-      at(t, function () { figs.forEach(function (o) { o.classList.remove('on'); }); if (hasBrain) host.style.opacity = '0.5'; title.classList.add('on'); });
-      at(t + 1700, function () { end(false); });
+      at(t, function () { title.classList.add('on'); });
+      at(t + 2700, function () { end(false); });
     }
     var started = false;
     function start() { if (started || ended) return; started = true; run(); }
@@ -3626,6 +3714,7 @@ window.__GRAPH = {"n":[["Carlos Hesed Virto Farfan","Carlos Hesed Virto Farfan",
   sync(true);
 })();
 </script>
+<script src="js/sitio3d.js"></script>
 
 </body>
 </html>
