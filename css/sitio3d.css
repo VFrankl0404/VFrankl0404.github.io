@@ -19,8 +19,6 @@
 .x-ready > .x-load, .gl-failed > .x-load { opacity: 0; }
 
 /* ---------- red de fondo en la portada (2D, bajo coste) ---------- */
-.fx-net { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; opacity: 0; transition: opacity 1.8s ease 0.4s; }
-.hero.go .fx-net { opacity: 1; }
 
 /* ---------- transición de cámara entre vistas ---------- */
 html.anim .view.enter > * { animation: none; }
@@ -252,7 +250,6 @@ html.anim .view.enter > * { animation: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   .view.cam-out, .view.cam-in, .curtain.slate::before, .curtain.slate::after, .curtain.slate span { animation: none !important; }
-  .fx-net { transition: none; }
 }
 
 /* el atributo hidden debe ganar a display:grid en la capa de la intro (antes quedaban a la vista sus barras y el botón) */

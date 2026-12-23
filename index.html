@@ -3,10 +3,66 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hesed Virto Farfan</title>
+<title>Hesed Virto Farfan · Neurociencia clínica, neuromodulación y psiquiatría</title>
 <meta name="description" content="Dr. Carlos Hesed Virto Farfan, médico cirujano e investigador RENACYT. Director del Centro de Investigación en Neurociencias (CENEURO), Universidad Andina del Cusco.">
+<meta name="author" content="Carlos Hesed Virto Farfan">
+<meta name="theme-color" content="#04060a">
+<meta name="color-scheme" content="dark light">
+<link rel="canonical" href="https://vfrankl0404.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Hesed Virto Farfan">
+<meta property="og:title" content="Dr. Carlos Hesed Virto Farfan · Neurociencia clínica, neuromodulación y psiquiatría">
+<meta property="og:description" content="Médico cirujano e investigador RENACYT nivel IV. Director del Centro de Investigación en Neurociencias (CENEURO), Universidad Andina del Cusco. 23 artículos, atlas 3D del sistema de estrés y cinco líneas de investigación.">
+<meta property="og:url" content="https://vfrankl0404.github.io/">
+<meta property="og:image" content="https://vfrankl0404.github.io/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cartel del sitio: Virto Farfan, con el atlas 3D del sistema de estrés humano">
+<meta property="og:locale" content="es_PE">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dr. Carlos Hesed Virto Farfan · Neurociencia clínica, neuromodulación y psiquiatría">
+<meta name="twitter:description" content="Médico cirujano e investigador RENACYT nivel IV. Director de CENEURO, Universidad Andina del Cusco.">
+<meta name="twitter:image" content="https://vfrankl0404.github.io/img/og.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Carlos Hesed Virto Farfan",
+  "alternateName": ["Hesed Virto Farfan", "Virto-Farfan H", "Virto-Farfan CH"],
+  "honorificPrefix": "Dr.",
+  "url": "https://vfrankl0404.github.io/",
+  "image": "https://vfrankl0404.github.io/img/foto_cv.jpg",
+  "jobTitle": "Director del Centro de Investigación en Neurociencias (CENEURO)",
+  "description": "Médico cirujano e investigador RENACYT nivel IV. Director del Centro de Investigación en Neurociencias (CENEURO), Universidad Andina del Cusco.",
+  "affiliation": { "@type": "CollegeOrUniversity", "name": "Universidad Andina del Cusco" },
+  "worksFor": { "@type": "ResearchOrganization", "name": "Centro de Investigación en Neurociencias (CENEURO)", "parentOrganization": { "@type": "CollegeOrUniversity", "name": "Universidad Andina del Cusco" } },
+  "memberOf": { "@type": "Organization", "name": "World Psychiatric Association" },
+  "knowsAbout": ["Neurociencia clínica", "Neuromodulación", "Psiquiatría", "Estimulación magnética transcraneal"],
+  "identifier": { "@type": "PropertyValue", "propertyID": "ORCID", "value": "0000-0002-5096-6941" },
+  "sameAs": [
+    "https://orcid.org/0000-0002-5096-6941",
+    "https://scholar.google.com/citations?user=in5jmjIAAAAJ",
+    "https://www.scopus.com/authid/detail.uri?authorId=58701920700",
+    "https://www.researchgate.net/profile/Carlos-Virto-Farfan",
+    "https://www.linkedin.com/in/carlos-hesed-virto-farfan-3b170b158"
+  ]
+}
+</script>
+<script>
+/* antes del primer pintado: tema guardado y marca de que hay JS (evita el parpadeo de tema y de fondo) */
+(function () {
+  var r = document.documentElement; r.classList.add('js');
+  try { var t = localStorage.getItem('theme'); if (t === 'dark' || t === 'light') r.setAttribute('data-theme', t); } catch (e) {}
+  /* los títulos de cartel esperan a su tipografía (como mucho 1,2 s) para no saltar de una fuente a otra */
+  function ok() { r.classList.add('fonts-ok'); }
+  if (document.fonts && document.fonts.load) { document.fonts.load('1em "League Gothic"').then(ok, ok); setTimeout(ok, 1200); } else ok();
+})();
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&amp;family=League+Gothic&amp;family=Sometype+Mono:wght@400;500&amp;display=swap">
 <style>
 /* Layout: monograph page. A narrow margin column carries the section number and label;
@@ -1287,36 +1343,60 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
 .cartel .hero-brain canvas { pointer-events: auto; }
 </style>
 <link rel="stylesheet" href="css/sitio3d.css">
+<link rel="stylesheet" href="css/ui.css">
 </head>
 <body>
 
-<header class="nav scene">
+<a class="skip" href="#inicio" id="skip"><span data-en="Skip to content">Saltar al contenido</span></a>
+<header class="nav scene" id="nav">
   <div class="wrap">
-    <a class="nav-name" href="#inicio">H. Virto Farfan</a>
+    <a class="nav-name" href="#inicio"><svg class="nav-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.2 3.5h11.6L21.5 20.5h-19z" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M9.4 9.2h5.2l1.5 7.3H7.9z" fill="currentColor"/></svg><span>H. Virto Farfan</span></a>
     <nav class="nav-links" aria-label="Secciones" data-en-aria-label="Sections">
       <a href="#inicio" data-en="Home">Inicio</a>
       <a href="#publicaciones" data-en="Publications">Publicaciones</a>
+      <span class="nav-sep" aria-hidden="true"></span>
       <a href="#escenario" data-en="Global stage">Escenario</a>
       <a href="#mapa" data-en="Map">Mapa</a>
       <a href="#atlas" data-en="3D atlas">Atlas 3D</a>
+      <span class="nav-sep" aria-hidden="true"></span>
       <a href="#lineas" data-en="Research">Líneas</a>
       <a href="#proyectos" data-en="Projects">Proyectos</a>
       <a href="#trayectoria" data-en="Career">Trayectoria</a>
+      <span class="nav-sep" aria-hidden="true"></span>
       <a href="#contacto" data-en="Contact">Contacto</a>
+      <i class="nav-ind" aria-hidden="true"></i>
     </nav>
     <div class="nav-tools">
       <span class="lang-toggle" role="group" aria-label="Idioma" data-en-aria-label="Language">
         <button type="button" id="lang-es" aria-pressed="true" lang="es" title="Español">ES</button>
         <button type="button" id="lang-en" aria-pressed="false" lang="en" title="English">EN</button>
       </span>
-      <button type="button" class="theme-btn" id="theme-toggle" aria-label="Cambiar entre tema claro y oscuro" data-en-aria-label="Switch between light and dark theme">
+      <button type="button" class="theme-btn" id="theme-toggle" aria-pressed="true" aria-label="Tema oscuro" data-en-aria-label="Dark theme">
         <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg>
-        <span id="theme-label">Tema oscuro</span>
+        <span id="theme-label" class="sr">Tema oscuro</span>
       </button>
+      <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu"><span class="menu-btn-t"><span class="mo"><span data-en="Menu">Menú</span></span><span class="mc"><span data-en="Close">Cerrar</span></span></span><span class="menu-btn-i" aria-hidden="true"><i></i><i></i></span></button>
     </div>
   </div>
   <div class="progress" id="progress" aria-hidden="true"></div>
 </header>
+<div class="menu" id="menu" hidden role="dialog" aria-modal="true" aria-label="Índice de secciones" data-en-aria-label="Section index">
+  <div class="menu-in">
+    <p class="menu-k"><span data-en="Index">Índice</span><span>CENEURO · Universidad Andina del Cusco</span></p>
+    <nav class="menu-links" aria-label="Secciones" data-en-aria-label="Sections">
+      <a href="#inicio"><b>01</b><span data-en="Home">Inicio</span></a>
+      <a href="#publicaciones"><b>02</b><span data-en="Publications">Publicaciones</span></a>
+      <a href="#escenario" class="g"><b>03</b><span data-en="Global stage">Escenario internacional</span></a>
+      <a href="#mapa"><b>04</b><span data-en="Research map">Mapa de la investigación</span></a>
+      <a href="#atlas"><b>05</b><span data-en="3D atlas">Atlas 3D</span></a>
+      <a href="#lineas" class="g"><b>06</b><span data-en="Research lines">Líneas de investigación</span></a>
+      <a href="#proyectos"><b>07</b><span data-en="Projects">Proyectos</span></a>
+      <a href="#trayectoria"><b>08</b><span data-en="Education and career">Formación y trayectoria</span></a>
+      <a href="#contacto" class="g"><b>09</b><span data-en="Contact">Contacto</span></a>
+    </nav>
+    <p class="menu-foot"><a href="cv.pdf"><span data-en="Download CV (PDF)">Descargar CV (PDF)</span></a><span>Dr. Carlos Hesed Virto Farfan · Cusco, <span data-en="Peru">Perú</span></span></p>
+  </div>
+</div>
 
 <main>
 <div class="view" data-view="inicio">
@@ -1341,10 +1421,10 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
           <span data-en="Download CV (PDF)">Descargar CV (PDF)</span>
         </a>
       </div>
-      <p class="hero-credit"><span data-en="3D brain: multiscale atlas of the human stress system (Virto-Farfan et al., manuscript submitted). Drag to rotate. <a href=&quot;#atlas-fuentes&quot;>Atlas sources</a>">Cerebro 3D: atlas multiescala del sistema de estrés humano (Virto-Farfan et al., manuscrito enviado). Arrastre para girarlo. <a href="#atlas-fuentes">Fuentes del atlas</a></span></p>
     </div>
+    <p class="hero-credit"><span data-en="<b>Drag to rotate.</b> 3D brain: multiscale atlas of the human stress system (Virto-Farfan et al., manuscript submitted). <a href=&quot;#atlas-fuentes&quot;>Atlas sources</a>"><b>Arrastre para girarlo.</b> Cerebro 3D: atlas multiescala del sistema de estrés humano (Virto-Farfan et al., manuscrito enviado). <a href="#atlas-fuentes">Fuentes del atlas</a></span></p>
     <figure class="hero-portrait">
-      <div class="frame"><img src="img/foto_cv.jpg" width="800" height="1067" alt="Retrato del Dr. Carlos Hesed Virto Farfan" data-en-alt="Portrait of Dr. Carlos Hesed Virto Farfan"></div>
+      <div class="frame"><img src="img/foto_cv.jpg" width="800" height="1067" decoding="async" fetchpriority="high" alt="Retrato del Dr. Carlos Hesed Virto Farfan" data-en-alt="Portrait of Dr. Carlos Hesed Virto Farfan"></div>
       <figcaption class="ficha">
         <span class="f-name">Dr. Carlos Hesed Virto Farfan</span>
         <span class="f-role"><span data-en="Physician · RENACYT Level IV researcher (CONCYTEC)">Médico cirujano · Investigador RENACYT nivel IV (CONCYTEC)</span></span>
@@ -1353,6 +1433,7 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
       </figcaption>
     </figure>
   </div>
+  <a class="scroll-cue" href="#perfil"><span data-en="Profile">Perfil</span></a>
   <div class="billing"><div class="wrap"><span><b>RENACYT</b> <span data-en="Level IV">nivel IV</span></span><span><b>CENEURO</b> · UAC</span><span><b>WPA</b> · <span data-en="Section on Disaster Psychiatry">Sección de Psiquiatría de Desastres</span></span><span><span data-en="23 articles · 5 research lines">23 artículos · 5 líneas de investigación</span></span></div></div>
 </section>
 
@@ -1382,22 +1463,22 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
 <section class="tiles-sec scene grain" id="explorar"><div class="wrap">
 <div class="block-head" data-reveal><p class="kicker"><span data-en="Explore">Explorar</span></p><h3><span data-en="Seven ways into his work">Siete entradas a su trabajo</span></h3></div>
 <div class="tiles">
-<a class="tile big" href="#atlas" data-reveal style="--d:0.00s"><img loading="lazy" src="img/atlas/01_Figure1_manuscrito.jpg" alt=""><span class="t-no">01</span><span class="t-title"><span data-en="3D atlas of the stress system">Atlas 3D del sistema de estrés</span></span><span class="t-sub"><span data-en="An open multiscale atlas of the human stress system. Manuscript submitted.">Un atlas abierto y multiescala del sistema de estrés humano. Manuscrito enviado.</span></span></a>
-<a class="tile" href="#escenario" data-reveal style="--d:0.12s"><img loading="lazy" src="img/hq/pnie_axial_dissection.jpg" alt=""><span class="t-no">02</span><span class="t-title"><span data-en="Global stage">Escenario internacional</span></span><span class="t-sub"><span data-en="WPA, four world congresses and a co-author network.">WPA, cuatro congresos mundiales y una red de coautores.</span></span></a>
-<a class="tile big" href="#publicaciones" data-reveal style="--d:0.30s"><img loading="lazy" src="img/hq/pnie_pathways.jpg" alt=""><span class="t-no">03</span><span class="t-title"><span data-en="Publications">Publicaciones</span></span><span class="t-sub"><span data-en="23 articles ordered by impact, each with its reference, links and an image.">23 artículos ordenados por impacto, cada uno con su referencia, sus enlaces y una imagen.</span></span></a>
-<a class="tile" href="#mapa" data-reveal style="--d:0.18s"><img loading="lazy" src="img/hq/sd_fig_3.svg" alt=""><span class="t-no">04</span><span class="t-title"><span data-en="Research map">Mapa de la investigación</span></span><span class="t-sub"><span data-en="Lines, articles and congresses as a single network.">Líneas, artículos y congresos como una sola red.</span></span></a>
-<a class="tile" href="#lineas" data-reveal style="--d:0.24s"><img loading="lazy" src="img/hq/pnie_cortex_medial.jpg" alt=""><span class="t-no">05</span><span class="t-title"><span data-en="Research lines">Líneas de investigación</span></span><span class="t-sub"><span data-en="Five lines and a clinical collaboration.">Cinco líneas y una colaboración clínica.</span></span></a>
-<a class="tile" href="#proyectos" data-reveal style="--d:0.36s"><img loading="lazy" src="img/atlas/03_publico_tour_guiado_FKBP5.jpg" alt=""><span class="t-no">06</span><span class="t-title"><span data-en="Projects">Proyectos</span></span><span class="t-sub"><span data-en="Ongoing trials, atlases and manuscripts.">Ensayos, atlas y manuscritos en curso.</span></span></a>
-<a class="tile" href="#trayectoria" data-reveal style="--d:0.42s"><img loading="lazy" src="img/foto_cv.jpg" alt=""><span class="t-no">07</span><span class="t-title"><span data-en="Education and career">Formación y trayectoria</span></span><span class="t-sub"><span data-en="Education, positions and academic activities.">Formación, cargos y actividades académicas.</span></span></a>
+<a class="tile big" href="#publicaciones" data-reveal style="--d:0.00s"><img loading="lazy" decoding="async" src="img/hq/pnie_pathways.jpg" alt=""><span class="t-no">02</span><span class="t-title"><span data-en="Publications">Publicaciones</span></span><span class="t-sub"><span data-en="23 articles ordered by impact, each with its reference, links and an image.">23 artículos ordenados por impacto, cada uno con su referencia, sus enlaces y una imagen.</span></span><span class="t-go" aria-hidden="true">→</span></a>
+<a class="tile" href="#escenario" data-reveal style="--d:0.05s"><img loading="lazy" decoding="async" src="img/hq/pnie_axial_dissection.jpg" alt=""><span class="t-no">03</span><span class="t-title"><span data-en="Global stage">Escenario internacional</span></span><span class="t-sub"><span data-en="WPA, four world congresses and a co-author network.">WPA, cuatro congresos mundiales y una red de coautores.</span></span><span class="t-go" aria-hidden="true">→</span></a>
+<a class="tile" href="#mapa" data-reveal style="--d:0.10s"><img loading="lazy" decoding="async" src="img/hq/sd_fig_3.svg" alt=""><span class="t-no">04</span><span class="t-title"><span data-en="Research map">Mapa de la investigación</span></span><span class="t-sub"><span data-en="Lines, articles and congresses as a single network.">Líneas, artículos y congresos como una sola red.</span></span><span class="t-go" aria-hidden="true">→</span></a>
+<a class="tile big" href="#atlas" data-reveal style="--d:0.15s"><img loading="lazy" decoding="async" src="img/atlas/01_Figure1_manuscrito.jpg" alt=""><span class="t-no">05</span><span class="t-title"><span data-en="3D atlas of the stress system">Atlas 3D del sistema de estrés</span></span><span class="t-sub"><span data-en="An open multiscale atlas of the human stress system. Manuscript submitted.">Un atlas abierto y multiescala del sistema de estrés humano. Manuscrito enviado.</span></span><span class="t-go" aria-hidden="true">→</span></a>
+<a class="tile" href="#lineas" data-reveal style="--d:0.20s"><img loading="lazy" decoding="async" src="img/hq/pnie_cortex_medial.jpg" alt=""><span class="t-no">06</span><span class="t-title"><span data-en="Research lines">Líneas de investigación</span></span><span class="t-sub"><span data-en="Five lines and a clinical collaboration.">Cinco líneas y una colaboración clínica.</span></span><span class="t-go" aria-hidden="true">→</span></a>
+<a class="tile" href="#proyectos" data-reveal style="--d:0.25s"><img loading="lazy" decoding="async" src="img/atlas/03_publico_tour_guiado_FKBP5.jpg" alt=""><span class="t-no">07</span><span class="t-title"><span data-en="Projects">Proyectos</span></span><span class="t-sub"><span data-en="Ongoing trials, atlases and manuscripts.">Ensayos, atlas y manuscritos en curso.</span></span><span class="t-go" aria-hidden="true">→</span></a>
+<a class="tile" href="#trayectoria" data-reveal style="--d:0.30s"><img loading="lazy" decoding="async" src="img/foto_cv.jpg" alt=""><span class="t-no">08</span><span class="t-title"><span data-en="Education and career">Formación y trayectoria</span></span><span class="t-sub"><span data-en="Education, positions and academic activities.">Formación, cargos y actividades académicas.</span></span><span class="t-go" aria-hidden="true">→</span></a>
 </div></div></section>
 </div>
 <div class="view" data-view="escenario">
 <!-- ============ § 2 Escenario internacional ============ -->
-<section class="chapter scene" id="global" data-chapter>
+<section class="chapter scene" id="global" data-chapter data-no="03">
   <div class="wrap"><div class="ch-inner">
-    <span class="ch-no" aria-hidden="true">§ 2</span>
+    <span class="ch-no" aria-hidden="true">03</span>
     <div class="ch-title">
-      <p class="kicker">World Psychiatric Association · World Congress of Psychiatry</p>
+      <p class="kicker"><b class="vh-no">03</b><span>World Psychiatric Association · World Congress of Psychiatry</span></p>
       <h2><span data-en="Global stage">Escenario internacional</span></h2>
       <p><span data-en="An office in the World Psychiatric Association, four World Congresses of Psychiatry and a co-author network across three continents.">Un cargo en la World Psychiatric Association, cuatro Congresos Mundiales de Psiquiatría y una red de coautores en tres continentes.</span></p>
     </div>
@@ -1496,11 +1577,11 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
 </div>
 <div class="view" data-view="mapa">
 <!-- ============ § 3 Mapa de la investigación ============ -->
-<section class="chapter scene" id="mapa" data-chapter>
+<section class="chapter scene" id="mapa" data-chapter data-no="04">
   <div class="wrap"><div class="ch-inner">
-    <span class="ch-no" aria-hidden="true">§ 3</span>
+    <span class="ch-no" aria-hidden="true">04</span>
     <div class="ch-title">
-      <p class="kicker"><span data-en="Knowledge graph">Grafo de conocimiento</span></p>
+      <p class="kicker"><b class="vh-no">04</b><span data-en="Knowledge graph">Grafo de conocimiento</span></p>
       <h2><span data-en="Research map">Mapa de la investigación</span></h2>
       <p><span data-en="Lines, articles, projects and congresses as a single network. Each color is a community detected in the graph.">Líneas, artículos, proyectos y congresos como una sola red. Cada color es una comunidad detectada en el grafo.</span></p>
     </div>
@@ -1520,9 +1601,9 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
 </div>
 <div class="view" data-view="lineas">
 <!-- ============ 1. Líneas ============ -->
-<section class="section" id="investigacion">
+<section class="section" id="investigacion" data-no="06">
   <div class="wrap">
-    <div class="sec-margin"><div class="sec-margin-inner"><span class="sec-no">§ 4</span><span class="label"><span data-en="Research">Investigación</span></span></div></div>
+    <div class="sec-margin"><span class="ghost" aria-hidden="true">06</span><div class="sec-margin-inner"><span class="sec-no">06</span><span class="label"><span data-en="Research">Investigación</span></span></div></div>
     <div class="sec-body">
       <div class="lines-intro">
         <div class="col">
@@ -1532,8 +1613,9 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
       </div>
 
       <div class="lines">
-        <article class="line" id="linea-1">
+        <article class="line has-fig" id="linea-1">
           <div class="line-no" aria-hidden="true">I</div>
+          <figure class="line-fig" hidden><a href="#atlas" data-atlas="dlpfc"><img data-line-snap="dlpfc" alt="" width="980" height="630" decoding="async"><span class="lf-go" aria-hidden="true">→</span></a><figcaption><b><span data-en="DLPFC · TMS target">CPFDL · diana de TMS</span></b><span data-en="Region of the 3D atlas">Región del atlas 3D</span></figcaption></figure>
           <div class="line-main">
             <h3><span data-en="Neuromodulation in depression and suicidal behavior">Neuromodulación en depresión y conducta suicida</span></h3>
             <p><span data-en="This line studies accelerated intermittent theta burst stimulation (iTBS), a form of transcranial magnetic stimulation, for severe depressive episodes and suicidal ideation through the PURURAUKA program. It also covers EEG-measured frontal alpha asymmetry and executive functions.">Estudia la estimulación magnética transcraneal con ráfagas theta intermitentes (iTBS) en esquema acelerado para el episodio depresivo grave y la ideación suicida, a través del programa PURURAUKA. Incorpora la asimetría alfa frontal medida por EEG y las funciones ejecutivas.</span></p>
@@ -1547,8 +1629,9 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
           </div>
         </article>
 
-        <article class="line" id="linea-2">
+        <article class="line has-fig" id="linea-2">
           <div class="line-no" aria-hidden="true">II</div>
+          <figure class="line-fig" hidden><a href="#atlas" data-atlas="pvn"><img data-line-snap="hipotalamo" alt="" width="980" height="630" decoding="async"><span class="lf-go" aria-hidden="true">→</span></a><figcaption><b><span data-en="Hypothalamus and HPA axis">Hipotálamo y eje HPA</span></b><span data-en="System of the 3D atlas">Sistema del atlas 3D</span></figcaption></figure>
           <div class="line-main">
             <h3><span data-en="Stress, trauma and psychoneuroendocrinology">Estrés, trauma y psiconeuroendocrinología</span></h3>
             <p><span data-en="This line addresses the stress response, from cortisol in high-altitude populations and coping styles to combat-related post-traumatic stress disorder and military psychiatry. It includes work on memory reconsolidation and on virtual reality combined with stress inoculation training.">Aborda la respuesta al estrés, desde el cortisol en poblaciones de altura y los estilos de afrontamiento hasta el trastorno de estrés postraumático de combate y la psiquiatría militar. Incluye trabajos sobre reconsolidación de memoria y sobre realidad virtual combinada con entrenamiento de inoculación del estrés.</span></p>
@@ -1620,13 +1703,14 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
 </div>
 <div class="view" data-view="publicaciones">
 <!-- ============ 2. Publicaciones ============ -->
-<section class="cine scene grain" id="cine" aria-labelledby="cine-h">
+<section class="cine scene grain" id="cine" aria-labelledby="cine-h" data-no="02">
   <div class="cine-head"><div class="stone" aria-hidden="true"></div><div class="wrap">
-    <p class="kicker"><span data-en="23 published articles · 5 research lines">23 artículos publicados · 5 líneas de investigación</span></p>
+    <span class="ghost" aria-hidden="true">02</span>
+    <p class="kicker"><b class="vh-no">02</b><span data-en="23 published articles · 5 research lines">23 artículos publicados · 5 líneas de investigación</span></p>
     <h2 id="cine-h"><span data-en="Publications">Publicaciones</span></h2>
     <p class="lede"><span data-en="First, five selected publications. Then all 23 articles, one per screen: a figure, a question, the finding, the full reference with its links and an image drawn from its own data.">Primero, cinco publicaciones seleccionadas. Después, los 23 artículos uno por pantalla: una cifra, una pregunta, el hallazgo, la referencia completa con sus enlaces y una imagen hecha con sus propios datos.</span></p>
   </div></div>
-<div class="estrenos" id="destacadas"><div class="wrap"><p class="kicker e-k"><span><span data-en="Selected publications">Publicaciones seleccionadas</span></span><span><span data-en="Five works">Cinco trabajos</span></span></p><article class="estreno big"><span class="e-no" aria-hidden="true">01</span><div class="e-body"><p class="e-meta">Brain Behav Immun Health · 2026</p><h4 class="e-t" lang="en">Accelerated Theta Burst Stimulation Transcranial Magnetic Stimulation (iTBS-TMS) Pururauka program for severe depressive episode and suicide ideation</h4><p class="e-design"><span data-en="36 adults with severe depression and suicidal ideation · accelerated iTBS for five days">36 adultos con depresión grave e ideación suicida · iTBS acelerada durante cinco días</span></p><p class="e-fig"><span class="e-hook m"><span data-en="38.89 <i>→</i> 13.61">38,89 <i>→</i> 13,61</span></span><span class="e-sub"><span data-en="Mean HAM-D, baseline to day 5">HAM-D media, del inicio al quinto día</span></span></p><p class="e-res"><span data-en="Mean HAM-D fell from 38.89 to 13.61 by day 5 and held at 12.36 at six months; 68% finished without depressive symptoms (MADRS).">La HAM-D media descendió de 38,89 a 13,61 al quinto día y se mantuvo en 12,36 a los seis meses; el 68 % terminó sin síntomas depresivos (MADRS).</span></p><p class="e-links"><a class="lk doi" href="https://doi.org/10.1016/j.bbih.2025.101154" target="_blank" rel="noopener">DOI</a><a class="lk" href="https://pubmed.ncbi.nlm.nih.gov/41479555/" target="_blank" rel="noopener">PubMed</a><a class="lk" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12753492/" target="_blank" rel="noopener">PMC</a><a class="e-go" href="#escena-01"><span data-en="Open the publication">Ver la publicación</span> <i aria-hidden="true">→</i></a></p></div><div class="e-thumb" aria-hidden="true"><span class="vis mini" data-mini="puru"></span></div></article><div class="cartelera"><article class="estreno"><span class="e-no" aria-hidden="true">02</span><div class="e-body"><p class="e-meta">Neuromodulation · 2026 · <b>Q1</b></p><h4 class="e-t" lang="en">Rewriting Reactivated Memories? A Systematic Review of Transcranial Magnetic Stimulation and Memory Reactivation and Reconsolidation Paradigms</h4><p class="e-design"><span data-en="Systematic review (PROSPERO CRD420261334930) · 5 studies">Revisión sistemática (PROSPERO CRD420261334930) · 5 estudios</span></p><p class="e-fig"><span class="e-hook"><span data-en="5">5</span></span><span class="e-sub"><span data-en="studies included">estudios incluidos</span></span></p><p class="e-res"><span data-en="TMS applied after a memory is reactivated may modify its reconsolidation; the dorsolateral prefrontal cortex was the predominant target.">La TMS aplicada tras reactivar un recuerdo podría modificar su reconsolidación; la corteza prefrontal dorsolateral fue el blanco predominante.</span></p><p class="e-links"><a class="lk doi" href="https://doi.org/10.1016/j.neurom.2026.05.016" target="_blank" rel="noopener">DOI</a><a class="lk" href="https://pubmed.ncbi.nlm.nih.gov/42536010/" target="_blank" rel="noopener">PubMed</a><a class="e-go" href="#escena-02"><span data-en="Open the publication">Ver la publicación</span> <i aria-hidden="true">→</i></a></p></div><div class="e-thumb" aria-hidden="true"><span class="vis mini" data-mini="memoria"></span></div></article><article class="estreno"><span class="e-no" aria-hidden="true">03</span><div class="e-body"><p class="e-meta">Front Psychiatry · 2026 · <b>Q1</b></p><h4 class="e-t" lang="en">Efficacy of transcranial magnetic stimulation in the treatment of combat-related PTSD: a systematic review and meta-analysis</h4><p class="e-design"><span data-en="Systematic review and meta-analysis · 7 studies, n = 963">Revisión sistemática y metaanálisis · 7 estudios, n = 963</span></p><p class="e-fig"><span class="e-hook"><span data-en="−20.39">−20,39</span></span><span class="e-sub"><span data-en="points, pooled pre-post change">puntos, cambio agrupado antes-después</span></span></p><p class="e-res"><span data-en="Pooled pre-post change of −20.39 points (95% CI: −23.94 to −16.83). Versus sham stimulation, −3.83 (95% CI: −16.32 to 8.65), not significant.">Cambio agrupado antes-después de −20,39 puntos (IC 95 %: −23,94 a −16,83). Frente a la estimulación simulada, −3,83 (IC 95 %: −16,32 a 8,65), no significativo.</span></p><p class="e-links"><a class="lk doi" href="https://doi.org/10.3389/fpsyt.2026.1756576" target="_blank" rel="noopener">DOI</a><a class="lk" href="https://pubmed.ncbi.nlm.nih.gov/41868833/" target="_blank" rel="noopener">PubMed</a><a class="lk" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12999802/" target="_blank" rel="noopener">PMC</a><a class="e-go" href="#escena-03"><span data-en="Open the publication">Ver la publicación</span> <i aria-hidden="true">→</i></a></p></div><div class="e-thumb" aria-hidden="true"><span class="vis mini" data-mini="tept"></span></div></article><article class="estreno"><span class="e-no" aria-hidden="true">04</span><div class="e-body"><p class="e-meta">Front Psychiatry · 2026 · <b>Q1</b></p><h4 class="e-t" lang="en">Combined intervention program of serious virtual reality games focused on controllability and Stress Inoculation Training in patients with major depression</h4><p class="e-design"><span data-en="Randomized study · n = 54 patients with major depression">Estudio aleatorizado · n = 54 pacientes con depresión mayor</span></p><p class="e-fig"><span class="e-hook m"><span data-en="18.15 <i>→</i> 10.33">18,15 <i>→</i> 10,33</span></span><span class="e-sub"><span data-en="HAM-D, in both groups">HAM-D, en ambos grupos</span></span></p><p class="e-res"><span data-en="HAM-D fell from 18.15 to 10.33 in both groups; motivation was significantly higher with virtual reality and stress inoculation training, at week 3 and at the end.">La HAM-D descendió de 18,15 a 10,33 en ambos grupos; la motivación fue significativamente mayor con realidad virtual e inoculación del estrés, en la semana 3 y al final.</span></p><p class="e-links"><a class="lk doi" href="https://doi.org/10.3389/fpsyt.2026.1701803" target="_blank" rel="noopener">DOI</a><a class="lk" href="https://pubmed.ncbi.nlm.nih.gov/42179992/" target="_blank" rel="noopener">PubMed</a><a class="lk" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13194408/" target="_blank" rel="noopener">PMC</a><a class="e-go" href="#escena-04"><span data-en="Open the publication">Ver la publicación</span> <i aria-hidden="true">→</i></a></p></div><div class="e-thumb" aria-hidden="true"><span class="vis mini" data-mini="rv"></span></div></article><article class="estreno"><span class="e-no" aria-hidden="true">05</span><div class="e-body"><p class="e-meta">Brain Behav Immun Health · 2025</p><h4 class="e-t" lang="en">Psychoneuroimmunoendocrinological and neuroanatomical basis of suicidal behavior: potential therapeutic strategies with a focus on transcranial magnetic stimulation (TMS)</h4><p class="e-design"><span data-en="Review">Revisión</span></p><p class="e-fig"><span class="e-hook m"><span data-en="> 720,000">> 720 000</span></span><span class="e-sub"><span data-en="suicide deaths per year">muertes por suicidio al año</span></span></p><p class="e-res"><span data-en="Integrates the stress axis, inflammation and prefrontal circuits into a model of suicidal behavior and proposes TMS as a therapeutic strategy.">Integra el eje del estrés, la inflamación y los circuitos prefrontales en un modelo de la conducta suicida y propone la TMS como estrategia terapéutica.</span></p><p class="e-links"><a class="lk doi" href="https://doi.org/10.1016/j.bbih.2025.101002" target="_blank" rel="noopener">DOI</a><a class="lk" href="https://pubmed.ncbi.nlm.nih.gov/40337353/" target="_blank" rel="noopener">PubMed</a><a class="lk" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12056966/" target="_blank" rel="noopener">PMC</a><a class="e-go" href="#escena-05"><span data-en="Open the publication">Ver la publicación</span> <i aria-hidden="true">→</i></a></p></div><div class="e-thumb" aria-hidden="true"><img loading="lazy" src="img/hq/pnie_cortex_lateral.jpg" alt=""></div></article></div></div></div>
+<div class="estrenos" id="destacadas"><div class="wrap"><p class="kicker e-k"><span><span data-en="Selected publications">Publicaciones seleccionadas</span></span><span><span data-en="Five works">Cinco trabajos</span></span></p><article class="estreno big"><span class="e-no" aria-hidden="true">01</span><div class="e-body"><p class="e-meta">Brain Behav Immun Health · 2026</p><h4 class="e-t" lang="en">Accelerated Theta Burst Stimulation Transcranial Magnetic Stimulation (iTBS-TMS) Pururauka program for severe depressive episode and suicide ideation</h4><p class="e-design"><span data-en="36 adults with severe depression and suicidal ideation · accelerated iTBS for five days">36 adultos con depresión grave e ideación suicida · iTBS acelerada durante cinco días</span></p><p class="e-fig"><span class="e-hook m"><span data-en="38.89 <i>→</i> 13.61">38,89 <i>→</i> 13,61</span></span><span class="e-sub"><span data-en="Mean HAM-D, baseline to day 5">HAM-D media, del inicio al quinto día</span></span></p><p class="e-res"><span data-en="Mean HAM-D fell from 38.89 to 13.61 by day 5 and held at 12.36 at six months; 68% finished without depressive symptoms (MADRS).">La HAM-D media descendió de 38,89 a 13,61 al quinto día y se mantuvo en 12,36 a los seis meses; el 68 % terminó sin síntomas depresivos (MADRS).</span></p><p class="e-links"><a class="lk doi" href="https://doi.org/10.1016/j.bbih.2025.101154" target="_blank" rel="noopener">DOI</a><a class="lk" href="https://pubmed.ncbi.nlm.nih.gov/41479555/" target="_blank" rel="noopener">PubMed</a><a class="lk" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12753492/" target="_blank" rel="noopener">PMC</a><a class="e-go" href="#escena-01"><span data-en="Open the publication">Ver la publicación</span> <i aria-hidden="true">→</i></a></p></div><div class="e-thumb" aria-hidden="true"><span class="vis mini" data-mini="puru"></span></div></article><div class="cartelera"><article class="estreno"><span class="e-no" aria-hidden="true">02</span><div class="e-body"><p class="e-meta">Neuromodulation · 2026 · <b>Q1</b></p><h4 class="e-t" lang="en">Rewriting Reactivated Memories? A Systematic Review of Transcranial Magnetic Stimulation and Memory Reactivation and Reconsolidation Paradigms</h4><p class="e-design"><span data-en="Systematic review (PROSPERO CRD420261334930) · 5 studies">Revisión sistemática (PROSPERO CRD420261334930) · 5 estudios</span></p><p class="e-fig"><span class="e-hook"><span data-en="5">5</span></span><span class="e-sub"><span data-en="studies included">estudios incluidos</span></span></p><p class="e-res"><span data-en="TMS applied after a memory is reactivated may modify its reconsolidation; the dorsolateral prefrontal cortex was the predominant target.">La TMS aplicada tras reactivar un recuerdo podría modificar su reconsolidación; la corteza prefrontal dorsolateral fue el blanco predominante.</span></p><p class="e-links"><a class="lk doi" href="https://doi.org/10.1016/j.neurom.2026.05.016" target="_blank" rel="noopener">DOI</a><a class="lk" href="https://pubmed.ncbi.nlm.nih.gov/42536010/" target="_blank" rel="noopener">PubMed</a><a class="e-go" href="#escena-02"><span data-en="Open the publication">Ver la publicación</span> <i aria-hidden="true">→</i></a></p></div><div class="e-thumb" aria-hidden="true"><span class="vis mini" data-mini="memoria"></span></div></article><article class="estreno"><span class="e-no" aria-hidden="true">03</span><div class="e-body"><p class="e-meta">Front Psychiatry · 2026 · <b>Q1</b></p><h4 class="e-t" lang="en">Efficacy of transcranial magnetic stimulation in the treatment of combat-related PTSD: a systematic review and meta-analysis</h4><p class="e-design"><span data-en="Systematic review and meta-analysis · 7 studies, n = 963">Revisión sistemática y metaanálisis · 7 estudios, n = 963</span></p><p class="e-fig"><span class="e-hook"><span data-en="−20.39">−20,39</span></span><span class="e-sub"><span data-en="points, pooled pre-post change">puntos, cambio agrupado antes-después</span></span></p><p class="e-res"><span data-en="Pooled pre-post change of −20.39 points (95% CI: −23.94 to −16.83). Versus sham stimulation, −3.83 (95% CI: −16.32 to 8.65), not significant.">Cambio agrupado antes-después de −20,39 puntos (IC 95 %: −23,94 a −16,83). Frente a la estimulación simulada, −3,83 (IC 95 %: −16,32 a 8,65), no significativo.</span></p><p class="e-links"><a class="lk doi" href="https://doi.org/10.3389/fpsyt.2026.1756576" target="_blank" rel="noopener">DOI</a><a class="lk" href="https://pubmed.ncbi.nlm.nih.gov/41868833/" target="_blank" rel="noopener">PubMed</a><a class="lk" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12999802/" target="_blank" rel="noopener">PMC</a><a class="e-go" href="#escena-03"><span data-en="Open the publication">Ver la publicación</span> <i aria-hidden="true">→</i></a></p></div><div class="e-thumb" aria-hidden="true"><span class="vis mini" data-mini="tept"></span></div></article><article class="estreno"><span class="e-no" aria-hidden="true">04</span><div class="e-body"><p class="e-meta">Front Psychiatry · 2026 · <b>Q1</b></p><h4 class="e-t" lang="en">Combined intervention program of serious virtual reality games focused on controllability and Stress Inoculation Training in patients with major depression</h4><p class="e-design"><span data-en="Randomized study · n = 54 patients with major depression">Estudio aleatorizado · n = 54 pacientes con depresión mayor</span></p><p class="e-fig"><span class="e-hook m"><span data-en="18.15 <i>→</i> 10.33">18,15 <i>→</i> 10,33</span></span><span class="e-sub"><span data-en="HAM-D, in both groups">HAM-D, en ambos grupos</span></span></p><p class="e-res"><span data-en="HAM-D fell from 18.15 to 10.33 in both groups; motivation was significantly higher with virtual reality and stress inoculation training, at week 3 and at the end.">La HAM-D descendió de 18,15 a 10,33 en ambos grupos; la motivación fue significativamente mayor con realidad virtual e inoculación del estrés, en la semana 3 y al final.</span></p><p class="e-links"><a class="lk doi" href="https://doi.org/10.3389/fpsyt.2026.1701803" target="_blank" rel="noopener">DOI</a><a class="lk" href="https://pubmed.ncbi.nlm.nih.gov/42179992/" target="_blank" rel="noopener">PubMed</a><a class="lk" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13194408/" target="_blank" rel="noopener">PMC</a><a class="e-go" href="#escena-04"><span data-en="Open the publication">Ver la publicación</span> <i aria-hidden="true">→</i></a></p></div><div class="e-thumb" aria-hidden="true"><span class="vis mini" data-mini="rv"></span></div></article><article class="estreno"><span class="e-no" aria-hidden="true">05</span><div class="e-body"><p class="e-meta">Brain Behav Immun Health · 2025</p><h4 class="e-t" lang="en">Psychoneuroimmunoendocrinological and neuroanatomical basis of suicidal behavior: potential therapeutic strategies with a focus on transcranial magnetic stimulation (TMS)</h4><p class="e-design"><span data-en="Review">Revisión</span></p><p class="e-fig"><span class="e-hook m"><span data-en="> 720,000">> 720 000</span></span><span class="e-sub"><span data-en="suicide deaths per year">muertes por suicidio al año</span></span></p><p class="e-res"><span data-en="Integrates the stress axis, inflammation and prefrontal circuits into a model of suicidal behavior and proposes TMS as a therapeutic strategy.">Integra el eje del estrés, la inflamación y los circuitos prefrontales en un modelo de la conducta suicida y propone la TMS como estrategia terapéutica.</span></p><p class="e-links"><a class="lk doi" href="https://doi.org/10.1016/j.bbih.2025.101002" target="_blank" rel="noopener">DOI</a><a class="lk" href="https://pubmed.ncbi.nlm.nih.gov/40337353/" target="_blank" rel="noopener">PubMed</a><a class="lk" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12056966/" target="_blank" rel="noopener">PMC</a><a class="e-go" href="#escena-05"><span data-en="Open the publication">Ver la publicación</span> <i aria-hidden="true">→</i></a></p></div><div class="e-thumb" aria-hidden="true"><img decoding="async" loading="lazy" src="img/hq/pnie_cortex_lateral.jpg" alt=""></div></article></div></div></div>
 <div class="todas" id="todas"><div class="wrap"><div class="todas-h"><p class="kicker"><span data-en="All 23, ordered by impact">Las 23, ordenadas por impacto</span></p><h3><span data-en="All publications">Todas las publicaciones</span></h3></div><div class="todas-tools"><div class="seen-box"><span id="seen-txt" aria-live="polite"></span><span class="seen-bar" aria-hidden="true"><i id="seen-bar"></i></span></div><button type="button" class="cine-btn auto" id="cine-auto" aria-pressed="false"><span class="ic" aria-hidden="true"></span><span class="lbl"><span data-en="Play all">Reproducir todo</span></span></button></div><div class="line-filter" role="group" aria-label="Filtrar por línea de investigación" data-en-aria-label="Filter by research line"><span class="label"><span data-en="Line">Línea</span></span><button type="button" class="chip" data-linef="all" aria-pressed="true"><span data-en="All">Todas</span></button><button type="button" class="chip" data-linef="1" aria-pressed="false"><span data-en="I · Neuromodulation">I · Neuromodulación</span></button><button type="button" class="chip" data-linef="2" aria-pressed="false"><span data-en="II · Stress and trauma">II · Estrés y trauma</span></button><button type="button" class="chip" data-linef="4" aria-pressed="false"><span data-en="IV · Andean health">IV · Salud andina</span></button><button type="button" class="chip" data-linef="5" aria-pressed="false"><span data-en="V · Neuroanatomy and education">V · Neuroanatomía y educación</span></button><button type="button" class="chip" data-linef="c" aria-pressed="false"><span data-en="Clinical collaboration">Colaboración clínica</span></button></div></div></div>
   <div class="cine-stage" id="cine-stage">
     <div class="cine-bar top"><div class="wrap">
@@ -1662,7 +1746,7 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
 <input type="range" id="p3d-range" min="0" max="1000" step="1" value="0" aria-label="Línea de tiempo del protocolo: cinco días y seguimiento a seis meses" data-en-aria-label="Protocol timeline: five days and six-month follow-up">
 </div>
 <p class="p3d-note"><span data-en="Schematic animation. The pulse count, the five days and the HAM-D means are those of the article; the pace of the bursts, the spread of pulses across days and the exact coil position are illustrative. The line joins the published means (baseline, day 5 and six months).">Animación esquemática. El número de pulsos, los cinco días y las medias de HAM-D son los del artículo; el ritmo de las ráfagas, el reparto de pulsos por día y la posición exacta de la bobina son ilustrativos. La línea une las medias publicadas (inicio, día 5 y seis meses).</span></p>
-</div><figure class="plate short"><div class="pimg"><img loading="lazy" src="img/hq/pururauka_protocol.jpg" width="2105" height="1437" alt="Protocolo Pururauka: sesiones diarias de iTBS y posición de la bobina sobre la corteza prefrontal" data-en-alt="Pururauka protocol: daily iTBS sessions and coil position over the prefrontal cortex"></div><figcaption><span data-en="Pururauka accelerated iTBS protocol and coil position. Figure from the article.">Protocolo Pururauka de iTBS acelerada y posición de la bobina. Figura del artículo.</span></figcaption></figure><div class="vis" data-vis="puru"></div></div></div></article>
+</div><figure class="plate short"><div class="pimg"><img decoding="async" loading="lazy" src="img/hq/pururauka_protocol.jpg" width="2105" height="1437" alt="Protocolo Pururauka: sesiones diarias de iTBS y posición de la bobina sobre la corteza prefrontal" data-en-alt="Pururauka protocol: daily iTBS sessions and coil position over the prefrontal cortex"></div><figcaption><span data-en="Pururauka accelerated iTBS protocol and coil position. Figure from the article.">Protocolo Pururauka de iTBS acelerada y posición de la bobina. Figura del artículo.</span></figcaption></figure><div class="vis" data-vis="puru"></div></div></div></article>
 <article class="escena" id="escena-02" data-pub="4" data-cut="cortina" data-meta="Neuromodulation · 2026 · Línea II · Estrés y trauma" data-meta-en="Neuromodulation · 2026 · Line II · Stress and trauma" data-line="2" data-hook="5" data-hook-en="5" data-q="¿Se puede modificar un recuerdo después de reactivarlo?" data-q-en="Can a memory be modified after it is reactivated?" data-t="Reescribir un recuerdo reactivado" data-t-en="Rewriting a reactivated memory" aria-labelledby="esc-t-02">
 <div class="wrap"><div class="esc-copy">
 <p class="esc-kicker"><span class="no"><span data-en="Publication">Publicación</span> 02</span><span><span data-en="Line II · Stress and trauma">Línea II · Estrés y trauma</span></span><span class="jbadge q1">Q1</span></p>
@@ -1703,7 +1787,7 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
 <h3 class="esc-title" id="esc-t-05"><span data-en="The basis of suicidal behavior">Bases de la conducta suicida</span></h3>
 <p class="esc-find"><span data-en="A review that integrates the stress axis, inflammation and prefrontal circuits (dorsolateral prefrontal cortex) into a model of suicidal behavior, and proposes TMS as a therapeutic strategy.">Revisión que integra el eje del estrés, la inflamación y los circuitos prefrontales (corteza prefrontal dorsolateral) en un modelo de la conducta suicida, y propone la TMS como estrategia terapéutica.</span></p>
 <div class="esc-ref"><p class="esc-ref-h"><span data-en="Reference">Referencia</span></p><p class="cite"><b class="fa">Virto-Farfan H</b>, Tafet GE. Psychoneuroimmunoendocrinological and neuroanatomical basis of suicidal behavior: potential therapeutic strategies with a focus on transcranial magnetic stimulation (TMS). <i>Brain Behav Immun Health</i>. 2025;46:101002. <a class="doi-l" href="https://doi.org/10.1016/j.bbih.2025.101002" target="_blank" rel="noopener">doi:10.1016/j.bbih.2025.101002</a></p><p class="esc-links"><a class="lk doi" href="https://doi.org/10.1016/j.bbih.2025.101002" target="_blank" rel="noopener">DOI</a><a class="lk" href="https://pubmed.ncbi.nlm.nih.gov/40337353/" target="_blank" rel="noopener">PubMed</a><a class="lk" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12056966/" target="_blank" rel="noopener">PMC</a></p></div>
-</div><div class="esc-vis"><figure class="plate"><div class="pimg"><img loading="lazy" src="img/hq/pnie_suicide_model.jpg" width="2081" height="2600" alt="Modelo integrador de las vías hacia la conducta suicida" data-en-alt="Integrative model of pathways to suicidal behavior"></div><figcaption><span data-en="Figures from the article. Choose a thumbnail to view it.">Figuras del artículo. Elija una miniatura para verla.</span></figcaption><div class="thumbs" role="group" aria-label="Figuras del artículo" data-en-aria-label="Figures from the article"><button type="button" aria-pressed="true" data-src="img/hq/pnie_suicide_model.jpg" data-alt="Modelo integrador de las vías hacia la conducta suicida" data-alt-en="Integrative model of pathways to suicidal behavior" aria-label="Figura 1" data-en-aria-label="Figure 1"><img loading="lazy" src="img/hq/pnie_suicide_model.jpg" alt=""></button><button type="button" aria-pressed="false" data-src="img/hq/pnie_cortex_lateral.jpg" data-alt="Corteza cerebral, vista lateral, coloreada por región" data-alt-en="Cerebral cortex, lateral view, colored by region" aria-label="Figura 2" data-en-aria-label="Figure 2"><img loading="lazy" src="img/hq/pnie_cortex_lateral.jpg" alt=""></button><button type="button" aria-pressed="false" data-src="img/hq/pnie_cortex_medial.jpg" data-alt="Corteza cerebral, vista medial, coloreada por región" data-alt-en="Cerebral cortex, medial view, colored by region" aria-label="Figura 3" data-en-aria-label="Figure 3"><img loading="lazy" src="img/hq/pnie_cortex_medial.jpg" alt=""></button><button type="button" aria-pressed="false" data-src="img/hq/pnie_axial_dissection.jpg" data-alt="Disección axial del cerebro con estructuras rotuladas" data-alt-en="Axial brain dissection with labeled structures" aria-label="Figura 4" data-en-aria-label="Figure 4"><img loading="lazy" src="img/hq/pnie_axial_dissection.jpg" alt=""></button></div></figure></div></div></article>
+</div><div class="esc-vis"><figure class="plate"><div class="pimg"><img decoding="async" loading="lazy" src="img/hq/pnie_suicide_model.jpg" width="2081" height="2600" alt="Modelo integrador de las vías hacia la conducta suicida" data-en-alt="Integrative model of pathways to suicidal behavior"></div><figcaption><span data-en="Figures from the article. Choose a thumbnail to view it.">Figuras del artículo. Elija una miniatura para verla.</span></figcaption><div class="thumbs" role="group" aria-label="Figuras del artículo" data-en-aria-label="Figures from the article"><button type="button" aria-pressed="true" data-src="img/hq/pnie_suicide_model.jpg" data-alt="Modelo integrador de las vías hacia la conducta suicida" data-alt-en="Integrative model of pathways to suicidal behavior" aria-label="Figura 1" data-en-aria-label="Figure 1"><img decoding="async" loading="lazy" src="img/hq/pnie_suicide_model.jpg" alt=""></button><button type="button" aria-pressed="false" data-src="img/hq/pnie_cortex_lateral.jpg" data-alt="Corteza cerebral, vista lateral, coloreada por región" data-alt-en="Cerebral cortex, lateral view, colored by region" aria-label="Figura 2" data-en-aria-label="Figure 2"><img decoding="async" loading="lazy" src="img/hq/pnie_cortex_lateral.jpg" alt=""></button><button type="button" aria-pressed="false" data-src="img/hq/pnie_cortex_medial.jpg" data-alt="Corteza cerebral, vista medial, coloreada por región" data-alt-en="Cerebral cortex, medial view, colored by region" aria-label="Figura 3" data-en-aria-label="Figure 3"><img decoding="async" loading="lazy" src="img/hq/pnie_cortex_medial.jpg" alt=""></button><button type="button" aria-pressed="false" data-src="img/hq/pnie_axial_dissection.jpg" data-alt="Disección axial del cerebro con estructuras rotuladas" data-alt-en="Axial brain dissection with labeled structures" aria-label="Figura 4" data-en-aria-label="Figure 4"><img decoding="async" loading="lazy" src="img/hq/pnie_axial_dissection.jpg" alt=""></button></div></figure></div></div></article>
 <article class="escena" id="escena-06" data-pub="12" data-cut="corte" data-meta="Psiquiatr Biol · 2024 · Línea II · Estrés y trauma" data-meta-en="Psiquiatr Biol · 2024 · Line II · Stress and trauma" data-line="2" data-hook="La curva se aplana" data-hook-en="The curve flattens" data-q="¿Qué le pasa al ritmo del cortisol en la depresión?" data-q-en="What happens to the cortisol rhythm in depression?" data-t="Cortisol en altura" data-t-en="Cortisol at altitude" aria-labelledby="esc-t-06">
 <div class="wrap"><div class="esc-copy">
 <p class="esc-kicker"><span class="no"><span data-en="Publication">Publicación</span> 06</span><span><span data-en="Line II · Stress and trauma">Línea II · Estrés y trauma</span></span></p>
@@ -1763,7 +1847,7 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
 <h3 class="esc-title" id="esc-t-11"><span data-en="Klingler at 3,400 metres">Klingler a 3 400 metros</span></h3>
 <p class="esc-find"><span data-en="Formaldehyde concentrations of 5%, 8% and 10% were compared in 40 bovine brains. 5% and 10% outperformed 8%, and 5% gave the best dissection quality and colour.">En 40 cerebros bovinos se compararon concentraciones de formaldehído al 5 %, 8 % y 10 %. El 5 % y el 10 % superaron al 8 %, y el 5 % dio la mejor calidad de disección y color.</span></p>
 <div class="esc-ref"><p class="esc-ref-h"><span data-en="Reference">Referencia</span></p><p class="cite"><b class="fa">Naveda H</b>, Vargas Y, Condori J, Montesinos A, Miranda F, Virto C, Rivas C, Miranda L, Gallegos Y, Peralta I, <span class="me">Virto-Farfan H</span>. Standardization of the Klingler Dissection Technique at 3400 m above Sea Level. <i>J Anat Soc India</i>. 2024;73(4):347–352. <a class="doi-l" href="https://doi.org/10.4103/jasi.jasi_58_24" target="_blank" rel="noopener">doi:10.4103/jasi.jasi_58_24</a></p><p class="esc-links"><a class="lk doi" href="https://doi.org/10.4103/jasi.jasi_58_24" target="_blank" rel="noopener">DOI</a></p></div>
-</div><div class="esc-vis"><div class="duo"><figure class="plate photo"><div class="pimg"><img loading="lazy" src="img/fig/klingler_15.jpg" width="664" height="440" alt="Disección de Klingler, vista lateral" data-en-alt="Klingler dissection, lateral view"></div></figure><figure class="plate photo"><div class="pimg"><img loading="lazy" src="img/fig/klingler_16.jpg" width="620" height="463" alt="Disección de Klingler, fibras profundas" data-en-alt="Klingler dissection, deep fibers"></div></figure></div><p class="vis-cap"><span data-en="Klingler dissection. Photograph from the dissection work in Cusco.">Disección de Klingler. Fotografía del trabajo de disección en Cusco.</span></p><div class="vis" data-vis="frascos"></div></div></div></article>
+</div><div class="esc-vis"><div class="duo"><figure class="plate photo"><div class="pimg"><img decoding="async" loading="lazy" src="img/fig/klingler_15.jpg" width="664" height="440" alt="Disección de Klingler, vista lateral" data-en-alt="Klingler dissection, lateral view"></div></figure><figure class="plate photo"><div class="pimg"><img decoding="async" loading="lazy" src="img/fig/klingler_16.jpg" width="620" height="463" alt="Disección de Klingler, fibras profundas" data-en-alt="Klingler dissection, deep fibers"></div></figure></div><p class="vis-cap"><span data-en="Klingler dissection. Photograph from the dissection work in Cusco.">Disección de Klingler. Fotografía del trabajo de disección en Cusco.</span></p><div class="vis" data-vis="frascos"></div></div></div></article>
 <article class="escena" id="escena-12" data-pub="13" data-cut="corte" data-meta="Rev Neuropsiquiatr · 2024 · Línea V · Neuroanatomía y educación" data-meta-en="Rev Neuropsiquiatr · 2024 · Line V · Neuroanatomy and education" data-line="5" data-hook="3 521 → 22" data-hook-en="3,521 → 22" data-q="De 3 521 artículos, ¿cuántos tratan el protocolo?" data-q-en="Of 3,521 articles, how many address the protocol?" data-t="Disección de Klingler: la evidencia" data-t-en="Klingler dissection: the evidence" aria-labelledby="esc-t-12">
 <div class="wrap"><div class="esc-copy">
 <p class="esc-kicker"><span class="no"><span data-en="Publication">Publicación</span> 12</span><span><span data-en="Line V · Neuroanatomy and education">Línea V · Neuroanatomía y educación</span></span></p>
@@ -1773,7 +1857,7 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
 <h3 class="esc-title" id="esc-t-12"><span data-en="Klingler dissection: the evidence">Disección de Klingler: la evidencia</span></h3>
 <p class="esc-find"><span data-en="A narrative review with a systematic search: of 3,521 articles, 53 were assessed and 22 addressed the white-matter fiber dissection protocol.">Revisión narrativa con búsqueda sistemática: de 3 521 artículos se evaluaron 53, y 22 trataban el protocolo de disección de fibras blancas.</span></p>
 <div class="esc-ref"><p class="esc-ref-h"><span data-en="Reference">Referencia</span></p><p class="cite"><b class="fa">Gallegos Laguna Y</b>, Peralta Orosco IB, <span class="me">Virto-Farfan H</span>. Klingler&#x27;s dissection in neuroanatomy learning: narrative review with a systematic search. <i>Rev Neuropsiquiatr</i>. 2024;87(2):153–168. <a class="doi-l" href="https://doi.org/10.20453/rnp.v87i2.5252" target="_blank" rel="noopener">doi:10.20453/rnp.v87i2.5252</a></p><p class="esc-links"><a class="lk doi" href="https://doi.org/10.20453/rnp.v87i2.5252" target="_blank" rel="noopener">DOI</a></p></div>
-</div><div class="esc-vis"><figure class="plate photo short"><div class="pimg"><img loading="lazy" src="img/fig/klingler_14.jpg" width="618" height="440" alt="Hemisferio cerebral disecado con la técnica de Klingler, fibras blancas expuestas" data-en-alt="Cerebral hemisphere dissected with the Klingler technique, white-matter fibers exposed"></div><figcaption><span data-en="Klingler dissection. Photograph from the dissection work in Cusco.">Disección de Klingler. Fotografía del trabajo de disección en Cusco.</span></figcaption></figure><div class="vis" data-vis="embudo"></div></div></div></article>
+</div><div class="esc-vis"><figure class="plate photo short"><div class="pimg"><img decoding="async" loading="lazy" src="img/fig/klingler_14.jpg" width="618" height="440" alt="Hemisferio cerebral disecado con la técnica de Klingler, fibras blancas expuestas" data-en-alt="Cerebral hemisphere dissected with the Klingler technique, white-matter fibers exposed"></div><figcaption><span data-en="Klingler dissection. Photograph from the dissection work in Cusco.">Disección de Klingler. Fotografía del trabajo de disección en Cusco.</span></figcaption></figure><div class="vis" data-vis="embudo"></div></div></div></article>
 <article class="escena" id="escena-13" data-pub="9" data-cut="fundido" data-meta="Horiz Med · 2025 · Línea V · Neuroanatomía y educación" data-meta-en="Horiz Med · 2025 · Line V · Neuroanatomy and education" data-line="5" data-hook="4,78 / 5" data-hook-en="4.78 / 5" data-q="¿Qué opinan 42 profesionales de un cerebro en realidad virtual?" data-q-en="What do 42 professionals make of a brain in virtual reality?" data-t="Neuroanatomía en realidad virtual" data-t-en="Neuroanatomy in virtual reality" aria-labelledby="esc-t-13">
 <div class="wrap"><div class="esc-copy">
 <p class="esc-kicker"><span class="no"><span data-en="Publication">Publicación</span> 13</span><span><span data-en="Line V · Neuroanatomy and education">Línea V · Neuroanatomía y educación</span></span></p>
@@ -1853,7 +1937,7 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
 <h3 class="esc-title" id="esc-t-20"><span data-en="The value of dissection">El valor de la disección</span></h3>
 <p class="esc-find"><span data-en="A letter to the editor defending real dissection as the basis of anatomy teaching in the face of virtual methods.">Carta al editor que defiende la disección real como base de la enseñanza de la anatomía frente a la virtualidad.</span></p>
 <div class="esc-ref"><p class="esc-ref-h"><span data-en="Reference">Referencia</span></p><p class="cite"><b class="fa">Virto-Farfan H</b>, Meza Delgado JF. El valor de la disección en la era de la virtualidad. <i>Rev Peruana Morfología</i>. 2021;1(2):27. <a class="doi-l" href="https://doi.org/10.51343/revperuanamorfologia.v1i2.728" target="_blank" rel="noopener">doi:10.51343/revperuanamorfologia.v1i2.728</a></p><p class="esc-links"><a class="lk doi" href="https://doi.org/10.51343/revperuanamorfologia.v1i2.728" target="_blank" rel="noopener">DOI</a></p></div>
-</div><div class="esc-vis"><figure class="plate photo"><div class="pimg"><img loading="lazy" src="img/fig/klingler_17.jpg" width="573" height="467" alt="Cerebro disecado con la técnica de Klingler sobre un paño azul" data-en-alt="Brain dissected with the Klingler technique on a blue cloth"></div><figcaption><span data-en="Klingler dissection. Photograph from the dissection work in Cusco.">Disección de Klingler. Fotografía del trabajo de disección en Cusco.</span></figcaption></figure></div></div></article>
+</div><div class="esc-vis"><figure class="plate photo"><div class="pimg"><img decoding="async" loading="lazy" src="img/fig/klingler_17.jpg" width="573" height="467" alt="Cerebro disecado con la técnica de Klingler sobre un paño azul" data-en-alt="Brain dissected with the Klingler technique on a blue cloth"></div><figcaption><span data-en="Klingler dissection. Photograph from the dissection work in Cusco.">Disección de Klingler. Fotografía del trabajo de disección en Cusco.</span></figcaption></figure></div></div></article>
 <article class="escena" id="escena-21" data-pub="1" data-cut="corte" data-meta="Front Neurol · 2026 · Colaboración clínica" data-meta-en="Front Neurol · 2026 · Clinical collaboration" data-line="c" data-hook="13 h" data-hook-en="13 h" data-q="¿Cuánto cuesta cada hora de retraso?" data-q-en="What does each hour of delay cost?" data-t="Ictus de circulación posterior" data-t-en="Posterior circulation stroke" aria-labelledby="esc-t-21">
 <div class="wrap"><div class="esc-copy">
 <p class="esc-kicker"><span class="no"><span data-en="Publication">Publicación</span> 21</span><span><span data-en="Clinical collaboration">Colaboración clínica</span></span></p>
@@ -1899,7 +1983,7 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
 </section>
 <section class="section" id="lista">
   <div class="wrap">
-    <div class="sec-margin"><div class="sec-margin-inner"><span class="sec-no">§ 5</span><span class="label"><span data-en="Publications">Publicaciones</span></span></div></div>
+    <div class="sec-margin"><div class="sec-margin-inner"><span class="sec-no">02</span><span class="label"><span data-en="Publications">Publicaciones</span></span></div></div>
     <div class="sec-body">
       <h2><span data-en="Complete list">Lista completa</span></h2>
       <p class="lede"><span data-en="The 23 articles in the same order as above, each with its Vancouver reference; tap a row to view it on screen. Then conference abstracts, chapters, accepted work and manuscripts under review.">Los 23 artículos en el mismo orden que arriba, con su referencia en formato Vancouver; toque una fila para verla en pantalla. Después, los resúmenes de congreso, los capítulos, lo aceptado y lo que está en revisión.</span></p>
@@ -2046,16 +2130,16 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
     </div>
     <div class="case-media">
       <div class="gallery" data-reveal="wipe">
-        <div class="gallery-lead"><img id="gal-lead" loading="lazy" src="img/sd_1_home.jpg" width="1200" height="750" alt="Pantalla de inicio del explorador" data-en-alt="Explorer home screen"></div>
+        <div class="gallery-lead"><img decoding="async" id="gal-lead" loading="lazy" src="img/sd_1_home.jpg" width="1200" height="750" alt="Pantalla de inicio del explorador" data-en-alt="Explorer home screen"></div>
         <div class="gallery-thumbs" role="group" aria-label="Capturas del explorador" data-en-aria-label="Explorer screenshots">
-          <button type="button" class="thumb" aria-pressed="true" data-src="img/sd_1_home.jpg" aria-label="Captura 1: inicio" data-en-aria-label="Screenshot 1: home"><img loading="lazy" src="img/sd_1_home.jpg" width="1200" height="750" alt=""></button>
-          <button type="button" class="thumb" aria-pressed="false" data-src="img/sd_3_explorer.jpg" aria-label="Captura 2: explorador" data-en-aria-label="Screenshot 2: explorer"><img loading="lazy" src="img/sd_3_explorer.jpg" width="1200" height="750" alt=""></button>
-          <button type="button" class="thumb" aria-pressed="false" data-src="img/sd_8_map.jpg" aria-label="Captura 3: mapa" data-en-aria-label="Screenshot 3: map"><img loading="lazy" src="img/sd_8_map.jpg" width="1200" height="750" alt=""></button>
+          <button type="button" class="thumb" aria-pressed="true" data-src="img/sd_1_home.jpg" aria-label="Captura 1: inicio" data-en-aria-label="Screenshot 1: home"><img decoding="async" loading="lazy" src="img/sd_1_home.jpg" width="1200" height="750" alt=""></button>
+          <button type="button" class="thumb" aria-pressed="false" data-src="img/sd_3_explorer.jpg" aria-label="Captura 2: explorador" data-en-aria-label="Screenshot 2: explorer"><img decoding="async" loading="lazy" src="img/sd_3_explorer.jpg" width="1200" height="750" alt=""></button>
+          <button type="button" class="thumb" aria-pressed="false" data-src="img/sd_8_map.jpg" aria-label="Captura 3: mapa" data-en-aria-label="Screenshot 3: map"><img decoding="async" loading="lazy" src="img/sd_8_map.jpg" width="1200" height="750" alt=""></button>
         </div>
       </div>
       <div class="plates-2">
-        <figure class="plate" data-reveal="wipe"><div class="pimg"><img loading="lazy" src="img/hq/sd_fig_3.svg" width="511" height="412" alt="Circuito sagital del estrés y sus transmisores" data-en-alt="Sagittal stress circuit and its transmitters"></div><figcaption><span data-en="Sagittal stress circuit. Figure from the manuscript.">Circuito sagital del estrés. Figura del manuscrito.</span></figcaption></figure>
-        <figure class="plate" data-reveal="wipe" style="--d:.15s"><div class="pimg"><img loading="lazy" src="img/hq/sd_fig_S2.svg" width="511" height="426" alt="Vías cerebrales en esquema sagital, figura suplementaria" data-en-alt="Brain pathways in a sagittal schematic, supplementary figure"></div><figcaption><span data-en="Pathways in a sagittal schematic. Supplementary figure.">Vías en esquema sagital. Figura suplementaria.</span></figcaption></figure>
+        <figure class="plate" data-reveal="wipe"><div class="pimg"><img decoding="async" loading="lazy" src="img/hq/sd_fig_3.svg" width="511" height="412" alt="Circuito sagital del estrés y sus transmisores" data-en-alt="Sagittal stress circuit and its transmitters"></div><figcaption><span data-en="Sagittal stress circuit. Figure from the manuscript.">Circuito sagital del estrés. Figura del manuscrito.</span></figcaption></figure>
+        <figure class="plate" data-reveal="wipe" style="--d:.15s"><div class="pimg"><img decoding="async" loading="lazy" src="img/hq/sd_fig_S2.svg" width="511" height="426" alt="Vías cerebrales en esquema sagital, figura suplementaria" data-en-alt="Brain pathways in a sagittal schematic, supplementary figure"></div><figcaption><span data-en="Pathways in a sagittal schematic. Supplementary figure.">Vías en esquema sagital. Figura suplementaria.</span></figcaption></figure>
       </div>
     </div>
   </div>
@@ -2085,7 +2169,7 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
       <p class="panel-note"><span data-en="Drag to rotate. Choose a system to highlight it.">Arrastre para girar. Elija un sistema para resaltarlo.</span></p>
       <p class="atlas-cta"><a class="btn btn-primary" href="#atlas"><span data-en="Explore the atlas region by region">Explorar el atlas región por región</span></a></p>
       <figure class="plate" data-reveal="wipe">
-        <div class="pimg"><img loading="lazy" src="img/atlas/01_Figure1_manuscrito.jpg" width="2130" height="1920" alt="Figura 1 del manuscrito: sistemas del atlas en 3D y mapa cortical de densidad del receptor 5-HT1A" data-en-alt="Figure 1 of the manuscript: atlas systems in 3D and cortical map of 5-HT1A receptor density"></div>
+        <div class="pimg"><img decoding="async" loading="lazy" src="img/atlas/01_Figure1_manuscrito.jpg" width="2130" height="1920" alt="Figura 1 del manuscrito: sistemas del atlas en 3D y mapa cortical de densidad del receptor 5-HT1A" data-en-alt="Figure 1 of the manuscript: atlas systems in 3D and cortical map of 5-HT1A receptor density"></div>
         <figcaption><span data-en="Figure 1 of the manuscript.">Figura 1 del manuscrito.</span></figcaption>
       </figure>
     </div>
@@ -2094,10 +2178,11 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
 </div>
 <div class="view" data-view="atlas">
 <!-- ============ Atlas 3D explorable ============ -->
-<section class="atlas3d scene grain" id="atlas3d" aria-labelledby="ax-h">
+<section class="atlas3d scene grain" id="atlas3d" aria-labelledby="ax-h" data-no="05">
   <div class="ax-head"><div class="wrap">
+    <span class="ghost" aria-hidden="true">05</span>
     <div>
-      <p class="kicker"><span data-en="CENEURO · Multiscale atlas of the stress system">CENEURO · Atlas multiescala del sistema de estrés</span></p>
+      <p class="kicker"><b class="vh-no">05</b><span data-en="CENEURO · Multiscale atlas of the stress system">CENEURO · Atlas multiescala del sistema de estrés</span></p>
       <h2 id="ax-h"><span data-en="3D atlas">Atlas 3D</span></h2>
     </div>
     <p class="ax-lede"><span data-en="The brain of this site, region by region: seven anatomical systems taken from open-licence atlases. Each structure shows its source atlas and, where there is one, the publication that studies it.">El cerebro de este sitio, región por región: siete sistemas anatómicos tomados de atlas de licencia abierta. Cada estructura muestra su atlas de origen y, cuando la hay, la publicación que la estudia.</span></p>
@@ -2113,7 +2198,7 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
     </div>
     <div class="ax-stage gl-host" id="ax-stage" tabindex="0" role="application" aria-label="Atlas cerebral en 3D. Flechas: girar. Más y menos: acercar y alejar. Inicio: vista inicial. Las regiones también están en la lista." data-en-aria-label="3D brain atlas. Arrow keys: rotate. Plus and minus: zoom. Home: initial view. The regions are also in the list.">
       <div class="stone" aria-hidden="true"></div>
-      <div class="gl-fallback"><img src="img/atlas/02_publico_atlas_detallado.jpg" alt="Vista fija del atlas 3D del sistema de estrés" data-en-alt="Still view of the 3D atlas of the stress system" loading="lazy"><p><span data-en="This browser cannot draw the 3D view. The list and the region cards still work.">Este navegador no puede dibujar la vista 3D. La lista y las fichas de región siguen funcionando.</span></p></div>
+      <div class="gl-fallback"><img decoding="async" src="img/atlas/02_publico_atlas_detallado.jpg" alt="Vista fija del atlas 3D del sistema de estrés" data-en-alt="Still view of the 3D atlas of the stress system" loading="lazy"><p><span data-en="This browser cannot draw the 3D view. The list and the region cards still work.">Este navegador no puede dibujar la vista 3D. La lista y las fichas de región siguen funcionando.</span></p></div>
       <p class="x-load"><span data-en="Loading 3D atlas">Cargando atlas 3D</span></p>
       <div class="ax-hud">
         <button type="button" class="x-btn" id="ax-home"><span data-en="Initial view">Vista inicial</span></button>
@@ -2141,9 +2226,9 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
 </div>
 <div class="view" data-view="proyectos">
 <!-- ============ 3. Proyectos ============ -->
-<section class="section" id="proyectos">
+<section class="section" id="proyectos" data-no="07">
   <div class="wrap">
-    <div class="sec-margin"><div class="sec-margin-inner"><span class="sec-no">§ 6</span><span class="label"><span data-en="Projects">Proyectos</span></span></div></div>
+    <div class="sec-margin"><span class="ghost" aria-hidden="true">07</span><div class="sec-margin-inner"><span class="sec-no">07</span><span class="label"><span data-en="Projects">Proyectos</span></span></div></div>
     <div class="sec-body">
       <h2><span data-en="Ongoing projects">Proyectos en curso</span></h2>
 
@@ -2208,9 +2293,9 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
 </div>
 <div class="view" data-view="trayectoria">
 <!-- ============ 4. Trayectoria ============ -->
-<section class="section" id="trayectoria">
+<section class="section" id="trayectoria" data-no="08">
   <div class="wrap">
-    <div class="sec-margin"><div class="sec-margin-inner"><span class="sec-no">§ 7</span><span class="label"><span data-en="Career">Trayectoria</span></span></div></div>
+    <div class="sec-margin"><span class="ghost" aria-hidden="true">08</span><div class="sec-margin-inner"><span class="sec-no">08</span><span class="label"><span data-en="Career">Trayectoria</span></span></div></div>
     <div class="sec-body">
       <h2><span data-en="Education and career">Formación y trayectoria</span></h2>
       <div class="two-col">
@@ -2245,7 +2330,7 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
 <!-- ============ 5. Actividades ============ -->
 <section class="section" id="actividades">
   <div class="wrap">
-    <div class="sec-margin"><div class="sec-margin-inner"><span class="sec-no">§ 8</span><span class="label"><span data-en="Activities">Actividades</span></span></div></div>
+    <div class="sec-margin"><div class="sec-margin-inner"><span class="sec-no">08</span><span class="label"><span data-en="Activities">Actividades</span></span></div></div>
     <div class="sec-body">
       <h2><span data-en="Academic activities">Actividades académicas</span></h2>
       <div class="acts">
@@ -2339,9 +2424,9 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
 </div>
 <div class="view" data-view="contacto">
 <!-- ============ 6. Contacto ============ -->
-<section class="section" id="contacto">
+<section class="section" id="contacto" data-no="09">
   <div class="wrap">
-    <div class="sec-margin"><div class="sec-margin-inner"><span class="sec-no">§ 9</span><span class="label"><span data-en="Contact">Contacto</span></span></div></div>
+    <div class="sec-margin"><span class="ghost" aria-hidden="true">09</span><div class="sec-margin-inner"><span class="sec-no">09</span><span class="label"><span data-en="Contact">Contacto</span></span></div></div>
     <div class="sec-body">
       <h2><span data-en="Contact">Contacto</span></h2>
       <div class="contact">
@@ -2373,11 +2458,31 @@ html:not(.anim) .nextup { opacity: 1; transform: none; }
 </div>
 </main>
 
-<footer class="footer scene"><div class="stone" aria-hidden="true"></div>
+<footer class="footer scene" id="pie">
   <div class="wrap">
-    <span><span data-en="Last updated: November 2026">Última actualización: noviembre de 2026</span></span>
-    <span>Dr. Carlos Hesed Virto Farfan · Cusco, <span data-en="Peru">Perú</span></span>
-  <p class="credit"><span data-en="3D brain: subset of the multiscale atlas of the human stress system (Virto-Farfan et al., manuscript submitted). <a href=&quot;#atlas-fuentes&quot;>Atlas sources</a>: CIT168 (CC BY 4.0) · Neudorfer 2020 (CC BY 4.0) · Harvard AAN (CC0) · Diedrichsen 2009 (CC BY) · Julich-Brain v3.1 (CC BY 4.0) · HCP-MMP1.0 (CC BY 4.0) · ICBM 2009a.">Cerebro 3D: subconjunto del atlas multiescala del sistema de estrés humano (Virto-Farfan et al., manuscrito enviado). <a href="#atlas-fuentes">Fuentes del atlas</a>: CIT168 (CC BY 4.0) · Neudorfer 2020 (CC BY 4.0) · Harvard AAN (CC0) · Diedrichsen 2009 (CC BY) · Julich-Brain v3.1 (CC BY 4.0) · HCP-MMP1.0 (CC BY 4.0) · ICBM 2009a.</span></p>
+    <div class="fin">
+      <svg class="fin-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.2 3.5h11.6L21.5 20.5h-19z" fill="none" stroke="currentColor" stroke-width="1"/><path d="M9.4 9.2h5.2l1.5 7.3H7.9z" fill="currentColor"/></svg>
+      <p class="fin-name">Dr. Carlos Hesed Virto Farfan</p>
+      <p class="fin-aff"><span data-en="Neuroscience Research Center (CENEURO) · Universidad Andina del Cusco · Cusco, Peru">Centro de Investigación en Neurociencias (CENEURO) · Universidad Andina del Cusco · Cusco, Perú</span></p>
+    </div>
+    <nav class="fin-nav" aria-label="Secciones (pie de página)" data-en-aria-label="Sections (footer)">
+      <a href="#inicio"><b>01</b><span data-en="Home">Inicio</span></a>
+      <a href="#publicaciones"><b>02</b><span data-en="Publications">Publicaciones</span></a>
+      <a href="#escenario"><b>03</b><span data-en="Global stage">Escenario</span></a>
+      <a href="#mapa"><b>04</b><span data-en="Map">Mapa</span></a>
+      <a href="#atlas"><b>05</b><span data-en="3D atlas">Atlas 3D</span></a>
+      <a href="#lineas"><b>06</b><span data-en="Research">Líneas</span></a>
+      <a href="#proyectos"><b>07</b><span data-en="Projects">Proyectos</span></a>
+      <a href="#trayectoria"><b>08</b><span data-en="Career">Trayectoria</span></a>
+      <a href="#contacto"><b>09</b><span data-en="Contact">Contacto</span></a>
+    </nav>
+    <dl class="creditos">
+      <div><dt><span data-en="3D brain">Cerebro 3D</span></dt><dd><span data-en="Subset of the multiscale atlas of the human stress system (Virto-Farfan et al., manuscript submitted).">Subconjunto del atlas multiescala del sistema de estrés humano (Virto-Farfan et al., manuscrito enviado).</span></dd></div>
+      <div><dt><a href="#atlas-fuentes"><span data-en="Atlas sources">Fuentes del atlas</span></a></dt><dd>CIT168 (CC BY 4.0) · Neudorfer 2020 (CC BY 4.0) · Harvard AAN (CC0) · Diedrichsen 2009 (CC BY) · Julich-Brain v3.1 (CC BY 4.0) · HCP-MMP1.0 (CC BY 4.0) · ICBM 2009a</dd></div>
+      <div><dt><span data-en="Typefaces">Tipografías</span></dt><dd>League Gothic · Alegreya · Sometype Mono</dd></div>
+      <div><dt><span data-en="Documents">Documentos</span></dt><dd><a href="cv.pdf"><span data-en="Curriculum vitae (PDF)">Currículum (PDF)</span></a> · <a href="https://orcid.org/0000-0002-5096-6941" target="_blank" rel="noopener">ORCID 0000-0002-5096-6941</a></dd></div>
+    </dl>
+    <p class="fin-fecha"><span data-en="Last updated: November 2026">Última actualización: noviembre de 2026</span></p>
   </div>
 </footer>
 <div class="curtain" id="curtain" aria-hidden="true"><div class="stone"></div><span id="curtain-label"></span></div>
@@ -2833,6 +2938,29 @@ window.__GRAPH = {"n":[["Carlos Hesed Virto Farfan","Carlos Hesed Virto Farfan",
       transparent: true, blending: T.AdditiveBlending, depthWrite: false, side: T.DoubleSide
     });
     var structs = [], target = null, targetMesh = null, focused = null;
+    /* Rampa de la portada y la intro: cada sistema toma un tono de la paleta del sitio (azul luminoso, hielo,
+       marino); la CPFDL izquierda, diana de la TMS, va en cobre. [tono, saturación, luminosidad] */
+    var RAMPA = { pfc: [0.603, 0.58, 0.6], limbico: [0.56, 0.52, 0.68], hipotalamo: [0.575, 0.32, 0.8], recompensa: [0.622, 0.55, 0.5], talamo: [0.6, 0.38, 0.57], tronco: [0.615, 0.5, 0.42], cerebelo: [0.612, 0.46, 0.35] };
+    var COBRE = 0xe6b08e;
+    function hashOf(str) { var h = 2166136261; for (var i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); } return ((h >>> 0) % 1000) / 1000; }
+    function tinte(m) {
+      var r = RAMPA[m.sistema]; if (!r) return new T.Color(m.color || '#8899aa');
+      var k = m.id.replace(/_(L|R|M)$/, ''), a = hashOf(k), b = hashOf(k + '*');
+      return new T.Color().setHSL(r[0] + (b - 0.5) * 0.03, r[1] * (0.86 + a * 0.2), Math.max(0.28, Math.min(0.86, r[2] + (a - 0.5) * 0.16)));
+    }
+    /* material más rico: Phong con borde luminoso (fresnel) y una iridiscencia fría muy leve */
+    function rico(mat, fuerza) {
+      var f = (fuerza == null ? 0.34 : fuerza).toFixed(2);
+      mat.onBeforeCompile = function (sh) {
+        sh.fragmentShader = sh.fragmentShader.replace('#include <output_fragment>',
+          'float fr = pow(1.0 - clamp(abs(dot(normalize(normal), normalize(vViewPosition))), 0.0, 1.0), 2.4);\n' +
+          'vec3 irid = mix(vec3(0.53, 0.71, 1.0), vec3(0.74, 0.92, 1.0), 0.5 + 0.5 * cos(fr * 5.2 + 0.8));\n' +
+          'outgoingLight += irid * fr * ' + f + ';\n#include <output_fragment>');
+      };
+      mat.customProgramCacheKey = function () { return 'rico' + f; };
+      return mat;
+    }
+    api.rico = rico;
     function b64(s) { var bin = window.atob(s), n = bin.length, u = new Uint8Array(n); for (var i = 0; i < n; i++) u[i] = bin.charCodeAt(i); return u.buffer; }
     function addMesh(m) {
       var p16 = new Int16Array(b64(m.pos)), arr = new Float32Array(p16.length);
@@ -2846,13 +2974,13 @@ window.__GRAPH = {"n":[["Carlos Hesed Virto Farfan","Carlos Hesed Virto Farfan",
       var mesh;
       if (m.sistema === 'contexto') { mesh = new T.Mesh(geo, shellMat); mesh.renderOrder = 5; }
       else {
-        var col = new T.Color(m.color || '#8899aa');
-        mesh = new T.Mesh(geo, new T.MeshPhongMaterial({ color: col, emissive: col, emissiveIntensity: 0.2, shininess: 55, specular: 0x33404f }));
+        var col = tinte(m);
+        mesh = new T.Mesh(geo, rico(new T.MeshPhongMaterial({ color: col, emissive: col.clone().multiplyScalar(0.55), emissiveIntensity: 0.2, shininess: 42, specular: 0x2a3956 })));
         mesh.userData = { sys: m.sistema, id: m.id, base: col.clone() };
         structs.push(mesh);
         if (m.id === 'dlpfc_L') {
           targetMesh = mesh;
-          mesh.material.color.set(0x7fd9ea); mesh.material.emissive.set(0x7fd9ea);
+          mesh.material.color.set(0xc4875c); mesh.material.emissive.set(0x4a2814);
           var c = m.centro || [-32, 45, 24];
           target = new T.Vector3(c[0] * 1.12, c[2] * 1.08, -c[1] * 1.08);
         }
@@ -3011,7 +3139,7 @@ window.__GRAPH = {"n":[["Carlos Hesed Virto Farfan","Carlos Hesed Virto Farfan",
   function swap(name, el, quiet) {
     Object.keys(views).forEach(function (k) { views[k].hidden = k !== name; });
     current = name;
-    qsa('.nav-links a').forEach(function (a) { if (a.getAttribute('href') === '#' + name) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+    qsa('.nav-links a, .menu-links a, .fin-nav a').forEach(function (a) { if (a.getAttribute('href') === '#' + name) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
     var slot = views[name].querySelector('[data-brain-slot]');
     if (!document.body.classList.contains('intro-on')) { if (slot) Brain.mount(slot); else if (name === 'inicio' && hero) Brain.mount(hero, true); }
     jump(el);
@@ -3715,6 +3843,8 @@ window.__GRAPH = {"n":[["Carlos Hesed Virto Farfan","Carlos Hesed Virto Farfan",
 })();
 </script>
 <script src="js/sitio3d.js"></script>
+<script src="js/fondo.js"></script>
+<script src="js/ui.js"></script>
 
 </body>
 </html>

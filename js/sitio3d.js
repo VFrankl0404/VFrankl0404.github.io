@@ -163,83 +163,7 @@
   }
   function geoCenter(geo) { if (!geo.boundingSphere) geo.computeBoundingSphere(); return geo.boundingSphere; }
 
-  /* ================= Red de fondo de la portada (lienzo 2D) ================= */
-  (function () {
-    var hero = qs('.hero.cartel'); if (!hero) return;
-    var cv = el('canvas', 'fx-net'); cv.setAttribute('aria-hidden', 'true');
-    hero.insertBefore(cv, hero.firstChild);
-    var ctx = cv.getContext('2d'); if (!ctx) return;
-    var W = 0, H = 0, dpr = 1, nodes = [], sig = [], raf = 0, last = 0, vis = true, mx = -9999, my = -9999, acc = 0;
-    var N = lite ? 26 : 62, R = lite ? 120 : 165;
-    function seed() {
-      nodes = [];
-      for (var i = 0; i < N; i++) nodes.push({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - 0.5) * 9, vy: (Math.random() - 0.5) * 9, r: 0.8 + Math.random() * 1.1, g: 0 });
-    }
-    function resize() {
-      var w = hero.clientWidth, h = hero.clientHeight; if (!w || !h) return;
-      dpr = Math.min(window.devicePixelRatio || 1, 1.5);
-      W = w; H = h; cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      if (!nodes.length) seed();
-      draw(0);
-    }
-    function draw(dt) {
-      ctx.clearRect(0, 0, W, H);
-      var i, j, a, b, d, dx, dy;
-      for (i = 0; i < nodes.length; i++) {
-        a = nodes[i];
-        a.x += a.vx * dt; a.y += a.vy * dt;
-        if (a.x < -20) a.x = W + 20; else if (a.x > W + 20) a.x = -20;
-        if (a.y < -20) a.y = H + 20; else if (a.y > H + 20) a.y = -20;
-        dx = a.x - mx; dy = a.y - my; d = Math.hypot(dx, dy);
-        var near = d < 190 ? 1 - d / 190 : 0;
-        a.g += (near - a.g) * Math.min(1, dt * 6);
-        if (near > 0 && d > 1) { a.x += (dx / d) * near * 14 * dt; a.y += (dy / d) * near * 14 * dt; }
-      }
-      ctx.lineWidth = 1;
-      for (i = 0; i < nodes.length; i++) {
-        a = nodes[i];
-        for (j = i + 1; j < nodes.length; j++) {
-          b = nodes[j]; dx = a.x - b.x; dy = a.y - b.y; d = dx * dx + dy * dy;
-          if (d > R * R) continue;
-          d = Math.sqrt(d);
-          var al = (1 - d / R) * (0.15 + 0.36 * Math.max(a.g, b.g));
-          ctx.strokeStyle = 'rgba(134,180,255,' + al.toFixed(3) + ')';
-          ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
-          if (!reduce && sig.length < (lite ? 2 : 5) && Math.random() < 0.0009) sig.push({ a: a, b: b, t: 0 });
-        }
-      }
-      for (i = 0; i < nodes.length; i++) {
-        a = nodes[i];
-        ctx.fillStyle = 'rgba(169,217,245,' + (0.22 + 0.6 * a.g).toFixed(3) + ')';
-        ctx.fillRect(a.x - a.r, a.y - a.r, a.r * 2, a.r * 2);
-      }
-      for (i = sig.length - 1; i >= 0; i--) {
-        var s = sig[i]; s.t += dt * 1.5;
-        if (s.t >= 1 || Math.hypot(s.a.x - s.b.x, s.a.y - s.b.y) > R) { sig.splice(i, 1); continue; }
-        ctx.fillStyle = 'rgba(230,176,142,' + (0.75 * Math.sin(Math.PI * s.t)).toFixed(3) + ')';
-        ctx.fillRect(s.a.x + (s.b.x - s.a.x) * s.t - 1.2, s.a.y + (s.b.y - s.a.y) * s.t - 1.2, 2.4, 2.4);
-      }
-    }
-    function loop(now) {
-      raf = 0;
-      if (!vis || document.hidden || hero.offsetParent === null) return;
-      var dt = last ? Math.min(0.1, (now - last) / 1000) : 0.016; last = now;
-      acc += dt;
-      if (acc >= 1 / 31) { draw(acc); acc = 0; }
-      raf = window.requestAnimationFrame(loop);
-    }
-    function kick() { if (!raf && !reduce && vis && !document.hidden) { last = 0; raf = window.requestAnimationFrame(loop); } }
-    if ('ResizeObserver' in window) new ResizeObserver(resize).observe(hero); else window.addEventListener('resize', resize);
-    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { vis = es[es.length - 1].isIntersecting; kick(); }).observe(hero);
-    document.addEventListener('visibilitychange', kick);
-    document.addEventListener('viewshow', kick);
-    window.addEventListener('pointermove', function (e) {
-      if (e.pointerType === 'touch') return;
-      var r = hero.getBoundingClientRect(); mx = e.clientX - r.left; my = e.clientY - r.top;
-    }, { passive: true });
-    resize(); kick();
-  })();
+  /* La red 2D de la portada se retiró: el fondo vivo de todo el sitio está en js/fondo.js. */
 
   /* ================= Intro: el cerebro se forma con partículas que convergen a sus vértices =================
      Se dibuja dentro de la escena del cerebro de portada (mismo renderer y misma cámara). */
@@ -349,12 +273,24 @@
 
     function sysName(k) { var m = en() ? data.sistemas_en : data.sistemas; return (m && m[k]) || k; }
     function gName(g) { return en() ? g.en : g.es; }
+    /* Paleta afinada: cada sistema tiene una familia de color (tono, saturación, luminosidad) dentro de la
+       paleta del sitio y cada región varía un poco dentro de su familia. Así el sistema se reconoce de un
+       vistazo y el conjunto no parece un arcoíris. Los colores originales del atlas no se usan aquí. */
+    var FAMILIA = { pfc: [0.605, 0.5, 0.62], limbico: [0.535, 0.5, 0.7], hipotalamo: [0.068, 0.58, 0.7], recompensa: [0.69, 0.36, 0.68], talamo: [0.59, 0.14, 0.8], tronco: [0.43, 0.2, 0.58], cerebelo: [0.615, 0.34, 0.44] };
+    function hash01(str) { var h = 2166136261; for (var i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); } return ((h >>> 0) % 1000) / 1000; }
+    function tono(sys, key) {
+      var f = FAMILIA[sys]; if (!f) return '#8899aa';
+      var a = hash01(key), b = hash01(key + '*'), c = new T.Color();
+      c.setHSL((f[0] + (b - 0.5) * 0.04 + 1) % 1, Math.min(1, f[1] * (0.82 + a * 0.36)), Math.max(0.3, Math.min(0.86, f[2] + (a - 0.5) * 0.2)));
+      return '#' + c.getHexString();
+    }
+    function sysColor(k) { var f = FAMILIA[k]; return f ? '#' + new T.Color().setHSL(f[0], f[1], f[2]).getHexString() : '#8899aa'; }
     function prepare(d) {
       data = d; groups = []; byKey = {};
       d.mallas.forEach(function (m) {
         if (m.sistema === 'contexto' || SKIP.test(m.id) || SYS.indexOf(m.sistema) < 0) return;
         var key = m.id.replace(/_(L|R|M)$/, ''), g = byKey[key];
-        if (!g) { g = byKey[key] = { key: key, sys: m.sistema, es: m.nombre, en: m.nombre_en || m.nombre, atlas: m.atlas, color: m.color || '#8899aa', items: [], meshes: [] }; groups.push(g); }
+        if (!g) { g = byKey[key] = { key: key, sys: m.sistema, es: m.nombre, en: m.nombre_en || m.nombre, atlas: m.atlas, color: T ? tono(m.sistema, key) : (m.color || '#8899aa'), items: [], meshes: [] }; groups.push(g); }
         g.items.push(m);
       });
       groups.sort(function (a, b) { return SYS.indexOf(a.sys) - SYS.indexOf(b.sys); });
@@ -363,14 +299,18 @@
     /* ----- lista, filtros y buscador (funcionan también sin WebGL) ----- */
     function buildChips() {
       clear(chipsEl);
-      var all = el('button', '', tr('Todos', 'All')); all.type = 'button'; all.setAttribute('aria-pressed', String(!filter));
-      all.addEventListener('click', function () { setFilter(null); }); chipsEl.appendChild(all);
-      SYS.forEach(function (k) {
-        var b = el('button'); b.type = 'button'; b.setAttribute('aria-pressed', String(filter === k));
-        var g0 = groups.filter(function (g) { return g.sys === k; })[0];
-        var i = el('i'); i.style.setProperty('--k', g0 ? g0.color : ''); b.appendChild(i); b.appendChild(document.createTextNode(sysName(k)));
-        b.addEventListener('click', function () { setFilter(filter === k ? null : k); });
+      /* leyenda: una fila por sistema, con su color y cuántas regiones tiene; la fila filtra la lista */
+      function fila(k, name, n, color) {
+        var b = el('button'); b.type = 'button'; b.setAttribute('aria-pressed', String(k ? filter === k : !filter));
+        var i = el('i'); if (color) i.style.setProperty('--k', color); else i.className = 'all';
+        b.appendChild(i); b.appendChild(el('span', '', name)); b.appendChild(el('small', '', String(n)));
+        b.addEventListener('click', function () { setFilter(k && filter !== k ? k : null); });
         chipsEl.appendChild(b);
+      }
+      fila(null, tr('Todos los sistemas', 'All systems'), groups.length, null);
+      SYS.forEach(function (k) {
+        var n = groups.filter(function (g) { return g.sys === k; }).length;
+        fila(k, sysName(k), n, T ? sysColor(k) : (groups.filter(function (g) { return g.sys === k; })[0] || {}).color);
       });
     }
     function shown(g) { return (!filter || g.sys === filter) && (!query || norm(g.es + ' ' + g.en + ' ' + g.key).indexOf(query) >= 0); }
@@ -470,7 +410,9 @@
         g.items.forEach(function (it) {
           var geo = Brain.geo[it.id]; if (!geo) return;
           var col = new T.Color(g.color);
-          var mesh = new T.Mesh(geo, new T.MeshPhongMaterial({ color: col, emissive: col, emissiveIntensity: 0.2, shininess: 55, specular: 0x33404f }));
+          var mat = new T.MeshPhongMaterial({ color: col, emissive: col.clone().multiplyScalar(0.6), emissiveIntensity: 0.2, shininess: 40, specular: 0x2a3956 });
+          if (Brain.rico) Brain.rico(mat, 0.22);
+          var mesh = new T.Mesh(geo, mat);
           mesh.userData = { g: g, side: it.lado, base: col, c: geoCenter(geo).center, r: geoCenter(geo).radius };
           g.meshes.push(mesh); scene.add(mesh);
         });
@@ -827,13 +769,24 @@
       orbit.update(dt);
       stage.renderer.render(scene, camera);
       coil.updateMatrixWorld(); tip.set(0, -92, 3).applyMatrix4(coil.matrixWorld);
-      place(tagR, focus, 0, 0); place(tagC, tip, 0, 0, away > 0.3);
+      place(tagR, focus, 'abajo'); place(tagC, tip, 'lado', away > 0.3);
     }
-    function place(tag, world, dx, dy, hide) {
+    /* Etiquetas fuera del cerebro, con línea guía hasta el punto que nombran: la de la bobina sale al margen
+       izquierdo (horizontal); la de la diana baja hasta el borde inferior (vertical). */
+    function place(tag, world, mode, hide) {
       v3.copy(world).project(camera);
-      var x = (v3.x * 0.5 + 0.5) * stage.W, y = (-v3.y * 0.5 + 0.5) * stage.H;
-      tag.style.transform = 'translate(' + (x + 8 + dx).toFixed(1) + 'px,' + (y - 7 + dy).toFixed(1) + 'px)';
-      tag.classList.toggle('on', !hide && x + 190 < stage.W && x > 0 && y > 56 && y < stage.H - 14);
+      var x = (v3.x * 0.5 + 0.5) * stage.W, y = (-v3.y * 0.5 + 0.5) * stage.H, ok, len;
+      if (mode === 'abajo') {
+        len = stage.H - 16 - y;
+        ok = len > 44 && x > 70 && x < stage.W - 30 && y > 40;
+        if (ok) { tag.style.transform = 'translate(' + (x - 2.5).toFixed(1) + 'px,' + (y - 2.5).toFixed(1) + 'px)'; if (Math.abs((tag._len || 0) - len) > 0.5) { tag._len = len; tag.style.height = len.toFixed(1) + 'px'; } }
+      } else {
+        len = x - 12;
+        var yy = Math.max(y, 96);
+        ok = len > 150 && Math.abs(yy - y) < 1 && y < stage.H - 20;
+        if (ok) { tag.style.transform = 'translate(12px,' + (y - 10).toFixed(1) + 'px)'; if (Math.abs((tag._len || 0) - len) > 0.5) { tag._len = len; tag.style.width = (len + 2.5).toFixed(1) + 'px'; } }
+      }
+      tag.classList.toggle('on', !hide && ok);
     }
     function start() {
       if (!stage) {

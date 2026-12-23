@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Marca del sitio: una piedra trapezoidal de cantería inca, cobre pálido sobre tinta -->
+  <rect width="32" height="32" fill="#04060a"/>
+  <path d="M9.4 6.5h13.2L27 25.5H5z" fill="none" stroke="#e6b08e" stroke-width="1.8" stroke-linejoin="miter"/>
+  <path d="M12.9 13h6.2l1.8 8.4h-9.8z" fill="#e6b08e"/>
+</svg>
